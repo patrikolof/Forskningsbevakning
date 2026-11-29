@@ -1,5 +1,31 @@
 [
  {
+  "id": "pmid:43107292",
+  "title": "Global Matrix 5.0 physical activity report card results for Thailand",
+  "authors": "Kaewking S, Widyastari DA, Saonuam P, Rasri N et al.",
+  "journal": "Journal of exercise science and fitness",
+  "date": "2027-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107292/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "pmid:43107067",
+  "title": "Global Matrix 5.0 physical activity report card results for Hong Kong children and adolescents",
+  "authors": "Huang WY, Sit CHP, Wong SWS, Wong MCS et al.",
+  "journal": "Journal of exercise science and fitness",
+  "date": "2027-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107067/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-29"
+ },
+ {
   "id": "pmid:42891930",
   "title": "Low health literacy among individuals with chronic disease in Kalaallit Nunaat: a cross-sectional study with implications for health literacy responsiveness",
   "authors": "Kjær F, Hald MH, Bast LS, Larsen TLJ et al.",
@@ -141,6 +167,19 @@
    "asthma + children"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "PPR:PPR1380440",
+  "title": "The Impact of Home Energy Efficiency Measures on Children’s Respiratory Health: A Scoping Review",
+  "authors": "Kulkarni R, Harrison E, Semple FF, Whitehouse A, Clemens T, Swann OV.",
+  "journal": "Wellcome Open Res",
+  "date": "2026-11-28",
+  "url": "https://europepmc.org/article/PPR/PPR1380440",
+  "source": "Preprint",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-11-29"
  },
  {
   "id": "pmid:43103598",
@@ -677,6 +716,19 @@
   "added": "2026-11-23"
  },
  {
+  "id": "pmid:43107317",
+  "title": "Association between pediatric urticaria and the development of allergic airway diseases: A longitudinal study on the temporal sequence to asthma and allergic rhinitis",
+  "authors": "Liang J, Li M, Zhao S, Cheng Y et al.",
+  "journal": "The World Allergy Organization journal",
+  "date": "2026-11-21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107317/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-11-29"
+ },
+ {
   "id": "pmid:43069817",
   "title": "Lifestyle- and health-related challenges in children with autism spectrum disorder: A systematic review",
   "authors": "Imam S, Rahman MM, Uddin MS, Morad MRU et al.",
@@ -740,6 +792,32 @@
    "asthma + children"
   ],
   "added": "2026-11-22"
+ },
+ {
+  "id": "pmid:43107066",
+  "title": "Overview of allergic disease: Severe asthma - WAO White Book on Allergy 2026 - 2.7",
+  "authors": "Carr TF, Bleecker ER",
+  "journal": "The World Allergy Organization journal",
+  "date": "2026-11-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107066/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "pmid:43107023",
+  "title": "Aeroallergen sensitization and polysensitization in children with sickle cell disease undergoing allergy evaluation in French Guiana: A retrospective study",
+  "authors": "Bafunyembaka G, Nacher M, Evens E, Furero P et al.",
+  "journal": "The World Allergy Organization journal",
+  "date": "2026-11-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107023/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-11-29"
  },
  {
   "id": "pmid:43097581",
@@ -3052,6 +3130,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43105286",
+  "title": "Cardiovascular Health in Firefighters and Law Enforcement Officers: Life's Essential 8 Within an Occupation-Informed Framework",
+  "authors": "Qadeer A, Forrester A, LeBlanc D, Sherwood R et al.",
+  "journal": "Clinical Medicine Insights. Cardiology",
+  "date": "2026-11-02",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43105286/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-29"
+ },
+ {
   "id": "pmid:43034615",
   "title": "Explainable machine learning for identifying overweight or obesity in preschool children: A multi-regional cross-sectional study in Heilongjiang, China",
   "authors": "Diao Y, Zhang X, Qiao H, Jin Z et al.",
@@ -5002,6 +5093,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43105909",
+  "title": "The Children's Allergy and Asthma Data Repository: Methods and shared resource overview",
+  "authors": "Gern JE, Reyes C, Yaeger M, Crisafi G et al.",
+  "journal": "The journal of allergy and clinical immunology. Global",
+  "date": "2026-10-19",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43105909/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-11-29"
+ },
+ {
   "id": "pmid:43105161",
   "title": "Indoor Air Quality and Asthma: A Scoping Review of the Evidence on Asthma Incidence and Poor Asthma Control (2010-2025)",
   "authors": "Pérez-Andreu MT, Lloreda AL, Benítez RG, Baqués AR et al.",
@@ -5094,6 +5198,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43106006",
+  "title": "Study design of the Binational Early Asthma and Microbiome Study, a prospective, observational birth cohort",
+  "authors": "Carr TF, Rosales C, Stern DA, Gameros M et al.",
+  "journal": "The journal of allergy and clinical immunology. Global",
+  "date": "2026-10-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106006/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-11-29"
  },
  {
   "id": "pmid:42964262",
@@ -9037,6 +9154,19 @@
    "asthma + overweight | obesity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43106424",
+  "title": "[Breathlessness in adults: IPCRG desktop helper for primary care physicians]",
+  "authors": "Kchaou K, Doe G, Hutchinson A, Sandberg J et al.",
+  "journal": "La Tunisie medicale",
+  "date": "2026-06-21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106424/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-29"
  },
  {
   "id": "pmid:42923047",
