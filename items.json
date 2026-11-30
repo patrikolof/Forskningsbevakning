@@ -1,5 +1,18 @@
 [
  {
+  "id": "pmid:43109146",
+  "title": "Effects of Metabolic and Bariatric Surgery on Musculoskeletal Pain, Physical Activity, and Quality of Life in Adults With Severe Obesity, and Associations Among These Outcomes: A Systematic Review",
+  "authors": "Aguirre-Tomas B, Moradell A, Ara-Gimeno S, Lozano-Berges G et al.",
+  "journal": "Clinical obesity",
+  "date": "2027-02-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109146/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-30"
+ },
+ {
   "id": "pmid:43107292",
   "title": "Global Matrix 5.0 physical activity report card results for Thailand",
   "authors": "Kaewking S, Widyastari DA, Saonuam P, Rasri N et al.",
@@ -169,6 +182,32 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43107472",
+  "title": "Self-reported successful weight loss strategies in a pediatric metabolic dysfunction-associated steatotic liver disease clinic",
+  "authors": "Fishbein M, Shyken P, Chen W",
+  "journal": "Nutrition in clinical practice : official publication of the American Society for Parenteral and Enteral Nutrition",
+  "date": "2026-11-29",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107472/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "pmid:43111063",
+  "title": "Association of body mass index with C-reactive protein and iron status in adolescent females",
+  "authors": "Nandinanti IN",
+  "journal": "Hematology, transfusion and cell therapy",
+  "date": "2026-11-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43111063/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-30"
+ },
+ {
   "id": "PPR:PPR1380440",
   "title": "The Impact of Home Energy Efficiency Measures on Children’s Respiratory Health: A Scoping Review",
   "authors": "Kulkarni R, Harrison E, Semple FF, Whitehouse A, Clemens T, Swann OV.",
@@ -180,6 +219,20 @@
    "asthma + children"
   ],
   "added": "2026-11-29"
+ },
+ {
+  "id": "pmid:43108617",
+  "title": "Transition of Care for Adolescents and Young Adults Living with Obesity: A Systematic Review with Indirect Evidence from Conditions Deemed Being Transferable",
+  "authors": "Torbahn G, Kapp P, Brauchmann J, Laudenbach L et al.",
+  "journal": "Obesity facts",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108617/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + adolescents"
+  ],
+  "added": "2026-11-30"
  },
  {
   "id": "pmid:43103598",
@@ -232,6 +285,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-28"
+ },
+ {
+  "id": "pmid:43108562",
+  "title": "Psychoeducational Chatbot (Demetra) for Preventing Childhood Overweight: Development and Usability Study",
+  "authors": "Purin B, Nicoletti AE, Bolpagni M, De Carli S et al.",
+  "journal": "JMIR pediatrics and parenting",
+  "date": "2026-11-26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108562/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-30"
  },
  {
   "id": "pmid:43098163",
@@ -1253,6 +1319,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-19"
+ },
+ {
+  "id": "pmid:43109793",
+  "title": "Intracellular amino acid metabolic alterations in older adults with different levels of sarcopenic obesity: Insights using a stable isotope pulse approach",
+  "authors": "Deutz NEP, Kang MC, Wierzchowska-McNew RA, Benz E et al.",
+  "journal": "Clinical nutrition (Edinburgh, Scotland)",
+  "date": "2026-11-17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109793/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-30"
  },
  {
   "id": "pmid:43092941",
@@ -3246,6 +3325,19 @@
    "asthma + children"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43109418",
+  "title": "Hypertension and associated factors among staff at a university in Ho Chi Minh City, Vietnam: A cross-sectional study",
+  "authors": "Pham VD, Nguyen TL, Le TTD",
+  "journal": "The Medical journal of Malaysia",
+  "date": "2026-11-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109418/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-11-30"
  },
  {
   "id": "pmid:43069677",
