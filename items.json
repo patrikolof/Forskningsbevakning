@@ -104,6 +104,149 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43118340",
+  "title": "The Clinical Utility of Delay Discounting and Demand as Therapeutic Targets for Improving Health Behaviors: Protocol for a Scoping Review",
+  "authors": "Sheffer CE, Proctor M, Foinquinos V, Freitas-Lemos R et al.",
+  "journal": "JMIR research protocols",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43118340/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43117334",
+  "title": "Triglyceride-glucose index is associated with postoperative recurrence in chronic rhinosinusitis with nasal polyps",
+  "authors": "Wang H, Chen W, Wang D, Liang Y et al.",
+  "journal": "Rhinology",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43117334/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43116478",
+  "title": "Airway epithelial heterogeneity in childhood asthma: Type 2, interferon, and repair-ECM programs",
+  "authors": "Zhang YX, Miao Y, Xue J, Wang N et al.",
+  "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43116478/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43113085",
+  "title": "Intermittent Asthma and Risk of Severe Exacerbation in Children",
+  "authors": "Williams P",
+  "journal": "Pediatrics",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113085/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43113084",
+  "title": "Role of the Peripheral Perfusion Index in Children With Bronchial Asthma",
+  "authors": "Opamen N, Abreo A",
+  "journal": "Pediatrics",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113084/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43113073",
+  "title": "Clinical Outcomes Associated With Long-Acting Beta-Agonist Escalation in Preschool Children With Severe Asthma: A Retrospective Hospital-Based Clinic Cohort Study",
+  "authors": "Lomonaco CR, Dunn CP",
+  "journal": "Pediatrics",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113073/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43113072",
+  "title": "Inflammatory Pathways in Residual Asthma Exacerbations Among Mepolizumab-Treated Urban Children: A Secondary Analysis of a Randomized Clinical Trial",
+  "authors": "Lepore N, Wang J",
+  "journal": "Pediatrics",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113072/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43113066",
+  "title": "Patterns of Respiratory Symptoms and Asthma Diagnosis in School-Aged Children: Three Birth Cohorts",
+  "authors": "Abramson SL",
+  "journal": "Pediatrics",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113066/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43113053",
+  "title": "Acceptance and Commitment Therapy-Based Parenting Program in Children With Co-Occurring Asthma and ADHD: A Randomized Clinical Trial",
+  "authors": "Lepore N, Wang J",
+  "journal": "Pediatrics",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113053/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43113043",
+  "title": "Budesonide-Formoterol vs Salbutamol as Reliever Therapy in Children With Mild Asthma (CARE): A 52-Week, Open-Label, Multicenter, Superiority, Randomized Controlled Trial",
+  "authors": "Bowen JL, Bird JA",
+  "journal": "Pediatrics",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113043/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43112938",
+  "title": "Asthma Management in Children: Practical Guidance for Health Care Professionals",
+  "authors": "Powers KE, Krugel C, Kaslovsky R, de Waal Malefyt SK",
+  "journal": "Pediatrics in review",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112938/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
   "id": "pmid:43099922",
   "title": "A pre-procedural machine learning model to predict hypoxemia risk in pediatric flexible bronchoscopy",
   "authors": "Chi W, Liu J, Li Y, Teng P",
@@ -169,6 +312,46 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43112972",
+  "title": "Effects of exercise and respiratory training in children and adolescents with asthma: a systematic review and network meta-analysis",
+  "authors": "Tian J, Feng Q, Xu X",
+  "journal": "Respiratory medicine",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112972/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43112970",
+  "title": "Extremely Low Childhood Opportunity Index and Inflammatory pathways in Urban Children with Asthma",
+  "authors": "Stenehjem K, Thames AH, Gadd S, Barrera L et al.",
+  "journal": "The Journal of allergy and clinical immunology",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112970/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
+ },
+ {
+  "id": "pmid:43112329",
+  "title": "Prevalence of overweight and obesity among healthcare-faculty university students in Jordan: A descriptive cross-sectional study",
+  "authors": "Salman A, Alduraidi H, Kora H, Al Ja'ar S et al.",
+  "journal": "PloS one",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112329/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-02"
+ },
+ {
   "id": "pmid:42976670",
   "title": "The epidemiology of acute respiratory syndromes in children presenting to public hospitals across NSW, Australia, 2013-2019",
   "authors": "Burrell R, Saravanos GL, Muscatello DJ, Britton PN",
@@ -180,6 +363,19 @@
    "asthma + children"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "PPR:PPR1381089",
+  "title": "Associations of diet quality and screen time with athletic performance and academic achievement among Moroccan high school boys and girls",
+  "authors": "Boudraine M, Elwahab F, Messaoudi H, Nadi H, Dohou N, Yamni K, Aboussaleh Y.",
+  "journal": "Research Square",
+  "date": "2026-11-30",
+  "url": "https://europepmc.org/article/PPR/PPR1381089",
+  "source": "Preprint",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-02"
  },
  {
   "id": "pmid:43107472",
@@ -229,8 +425,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43108617/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-11-30"
  },
@@ -663,6 +859,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-25"
+ },
+ {
+  "id": "pmid:43116158",
+  "title": "Parental atopy, North American residence, and birthplace as determinants of childhood atopic disease in Indian immigrant families",
+  "authors": "Dadha P, Kodoth SM, Sehgal S, Warren C et al.",
+  "journal": "The World Allergy Organization journal",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43116158/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-02"
  },
  {
   "id": "pmid:43084124",
@@ -7641,6 +7850,20 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43114238",
+  "title": "Dietary caffeine intake and current asthma among U.S. children and adolescents: a cross-sectional study based on NHANES 2011-2020",
+  "authors": "Zhang M, Zhang Y, Tian Y, Zhang X et al.",
+  "journal": "BMC pediatrics",
+  "date": "2026-09-03",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43114238/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-02"
+ },
+ {
   "id": "pmid:42691683",
   "title": "Changes in adolescents' asthma knowledge, social support-seeking behaviors, and asthma self-management following an online peer support program",
   "authors": "Nouh FM, Abualruz H, Barghouthi ED, Qutishat M et al.",
@@ -9324,6 +9547,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-28"
+ },
+ {
+  "id": "pmid:43116591",
+  "title": "Systemic inflammation and immunoendocrine regulation in patients with gastroesophageal reflux disease, obesity and chronic obstructive pulmonary disease",
+  "authors": "Derbak MA, Motylchak EМ, Koval GM, Timashev VV et al.",
+  "journal": "Wiadomosci lekarskie (Warsaw, Poland : 1960)",
+  "date": "2026-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43116591/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-02"
  },
  {
   "id": "pmid:43094394",
