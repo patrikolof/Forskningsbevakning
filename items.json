@@ -13,6 +13,19 @@
   "added": "2026-11-30"
  },
  {
+  "id": "pmid:43122227",
+  "title": "Metabolic Syndrome-Associated Osteoarthritis: Linking Systemic Metabolic Dysregulation to Disease Pathogenesis and Therapeutic Perspectives",
+  "authors": "Zhang X, Ding G, Ni B, Jia L et al.",
+  "journal": "International journal of biological sciences",
+  "date": "2027-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122227/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-03"
+ },
+ {
   "id": "pmid:43107292",
   "title": "Global Matrix 5.0 physical activity report card results for Thailand",
   "authors": "Kaewking S, Widyastari DA, Saonuam P, Rasri N et al.",
@@ -102,6 +115,84 @@
    "asthma + children"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43123709",
+  "title": "Resting Heart Rate as an Undervalued Biomarker in Preventive Cardiology: Reappraising Its Prognostic Role Relative to Body Mass Index",
+  "authors": "Luedde M, Liu SX, Dissman R, Kostev K et al.",
+  "journal": "European journal of preventive cardiology",
+  "date": "2026-12-02",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43123709/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43122327",
+  "title": "Impact of a Family-Based Health Promoting Intervention on Cardiometabolic Risk Markers in Partners of Women With Prior Gestational Diabetes: A Secondary Analysis of the Face-It Randomised Controlled Trial",
+  "authors": "Pico ML, Grunnet LG, Damm P, Mathiesen ER et al.",
+  "journal": "Diabetes, obesity & metabolism",
+  "date": "2026-12-02",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122327/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43123584",
+  "title": "Caregiver Perspectives on Primary and Specialty Involvement in Pediatric Asthma Management: A Qualitative Study",
+  "authors": "Bohnhoff J, Kohut M, Schwartz D, Glenn D et al.",
+  "journal": "JAMA network open",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43123584/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43120907",
+  "title": "Acute Severe Asthma Severity Scores in Children and Young People: A Systematic Review",
+  "authors": "Paulson S, Lee Qiyu M, Jump P, Gurung A et al.",
+  "journal": "Pediatric pulmonology",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43120907/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43119490",
+  "title": "Factors associated with nursing students' awareness and knowledge of metabolic syndrome and its related conditions",
+  "authors": "Etoom M, Ahmad M, Malkawi R",
+  "journal": "Applied nursing research : ANR",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119490/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43118578",
+  "title": "Prenatal Lifestyle Associations with Birth Measurements and Adverse Birth Outcomes: Secondary Analysis of the PEARS RCT of Women with Overweight or Obesity",
+  "authors": "Philippe K, Douglass AP, McAuliffe FM, Phillips CM",
+  "journal": "Archives of medical research",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43118578/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-03"
  },
  {
   "id": "pmid:43118340",
@@ -312,6 +403,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "PPR:PPR1384200",
+  "title": "Diagnostic performance of the ERS childhood asthma algorithm in routine specialist care",
+  "authors": "Sasaki M, Goutaki M, de Jong CC, Moeller A, Usemann J, Regamey N, on behalf of the SPAC Study Team, Kuehni CE.",
+  "journal": "medRxiv",
+  "date": "2026-12-01",
+  "url": "https://europepmc.org/article/PPR/PPR1384200",
+  "source": "Preprint",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-03"
+ },
+ {
   "id": "pmid:43112972",
   "title": "Effects of exercise and respiratory training in children and adolescents with asthma: a systematic review and network meta-analysis",
   "authors": "Tian J, Feng Q, Xu X",
@@ -320,8 +424,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43112972/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-02"
  },
@@ -391,6 +495,19 @@
   "added": "2026-11-30"
  },
  {
+  "id": "pmid:43121693",
+  "title": "Gluten-free Diet and Metabolic Dysfunction-associated Steatotic Liver Disease: Mechanisms and Therapeutic Potential",
+  "authors": "Meng D, Jiang Z, Yao Y, Ye M et al.",
+  "journal": "Journal of clinical and translational hepatology",
+  "date": "2026-11-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121693/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-03"
+ },
+ {
   "id": "pmid:43111063",
   "title": "Association of body mass index with C-reactive protein and iron status in adolescent females",
   "authors": "Nandinanti IN",
@@ -415,6 +532,19 @@
    "asthma + children"
   ],
   "added": "2026-11-29"
+ },
+ {
+  "id": "pmid:43122269",
+  "title": "Differences in Gut Microbiota and Metabolite Profiles Between Paediatric Allergic Rhinitis and Combined Allergic Rhinitis-Asthma Syndrome: A Preliminary Cross-Sectional Study",
+  "authors": "Pan JQ, Guo Y, Pan ZZ, Lu MP et al.",
+  "journal": "Journal of asthma and allergy",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122269/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-03"
  },
  {
   "id": "pmid:43108617",
@@ -1528,6 +1658,33 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-19"
+ },
+ {
+  "id": "pmid:43121687",
+  "title": "Clinical features and genetic spectrum of primary ciliary dyskinesia suspected children in southwestern China: a single-center retrospective analysis",
+  "authors": "Li J, Wei Q, Lu F, Lv L et al.",
+  "journal": "Frontiers in medicine",
+  "date": "2026-11-17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121687/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43121605",
+  "title": "Acute-phase clinical characteristics associated with pediatric post-infectious bronchiolitis or bronchitis obliterans: a systematic review and meta-analysis",
+  "authors": "Zhou G, Xu Q",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-11-17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121605/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-03"
  },
  {
   "id": "pmid:43109793",
@@ -7533,6 +7690,32 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43120612",
+  "title": "Insufficient physical activity and its associated factors among adults in Eastern African countries: a systematic review and meta-analysis",
+  "authors": "Abuhay HW, Kolbe Alexander TL, Derseh NM, Gyawali P et al.",
+  "journal": "Systematic reviews",
+  "date": "2026-09-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43120612/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43120415",
+  "title": "Interaction effects of asthma severity and control on the mental health of children with asthma: findings from a South-Eastern Nigeria Tertiary Hospital",
+  "authors": "Ogbonna IF",
+  "journal": "BMC pediatrics",
+  "date": "2026-09-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43120415/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-03"
+ },
+ {
   "id": "pmid:42794252",
   "title": "Mapping Randomized Controlled Trials of Family- and Community-Centered Healthcare Interventions for Pediatric Asthma, Type 1 Diabetes, or Juvenile Idiopathic Arthritis-A Scoping Review",
   "authors": "Solgaard Nielsen S, Bricca A, Orologas S, Malby Schoos AM et al.",
@@ -7858,8 +8041,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43114238/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-02"
  },
