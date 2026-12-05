@@ -117,6 +117,32 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43139249",
+  "title": "Effects of a MyPlate-based intervention on muscle strength, function, and body composition in overweight and/or obese older adults, using the health belief model",
+  "authors": "Jahromi EF, Kaveh MH, Karimi M, Akbarzadeh M",
+  "journal": "Experimental gerontology",
+  "date": "2026-12-04",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139249/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "pmid:43138395",
+  "title": "[Family function as a factor associated with asthma control in children]",
+  "authors": "Sandoval-Gutiérrez JE, Galindo-Pacheco LV, García-Jiménez JJ, Sosa-Bustamante GP et al.",
+  "journal": "Revista medica del Instituto Mexicano del Seguro Social",
+  "date": "2026-12-03",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43138395/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-05"
+ },
+ {
   "id": "pmid:43132434",
   "title": "Diagnostic performance of fractional exhaled nitric oxide for asthma in children",
   "authors": "Sasaki M, Goutaki M, de Jong CCM, Heer P et al.",
@@ -284,6 +310,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43135382",
+  "title": "The PAC-D study: a survey of knowledge, attitude, and practice of Thai pediatricians on asthma control assessment and inhaler device selection in children",
+  "authors": "Srichaisawat P, Rianteerasak P",
+  "journal": "Asia Pacific allergy",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135382/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-05"
  },
  {
   "id": "pmid:43133784",
@@ -1509,6 +1548,32 @@
    "asthma + children"
   ],
   "added": "2026-11-21"
+ },
+ {
+  "id": "pmid:43135591",
+  "title": "Clinical and functional airway profiles in children with asthma with and without sickle cell disease: a comparative study and explainable machine-learning analysis",
+  "authors": "Bafunyembaka G, Missindu JM, Oubda B, Ba A et al.",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-11-19",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135591/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "pmid:43134947",
+  "title": "The efficacy and safety of breathing exercise for the management of childhood asthma: a systematic review and meta-analysis",
+  "authors": "Li C, Dong A, Wang L, Wei L et al.",
+  "journal": "Frontiers in medicine",
+  "date": "2026-11-19",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43134947/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-05"
  },
  {
   "id": "pmid:43092021",
@@ -3412,8 +3477,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43131030/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-04"
  },
@@ -3949,8 +4014,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43127922/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-04"
  },
@@ -5485,6 +5550,19 @@
    "asthma + children"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43135148",
+  "title": "Is There a Cross-Generational Association between Air Pollution and Childhood Asthma?",
+  "authors": "Sommar J, Meister K, Geels C, Frohn LM et al.",
+  "journal": "Environmental health perspectives",
+  "date": "2026-10-22",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135148/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-05"
  },
  {
   "id": "pmid:43075556",
