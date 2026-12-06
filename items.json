@@ -117,6 +117,45 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43143169",
+  "title": "Childhood Asthma and ADHD: A Prospective Study of Bidirectional Longitudinal Associations",
+  "authors": "Grube C, Hernández-Lorca M, Kyvsgaard J, Sultan T et al.",
+  "journal": "The journal of allergy and clinical immunology. In practice",
+  "date": "2026-12-05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43143169/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-06"
+ },
+ {
+  "id": "pmid:43142774",
+  "title": "Exploring the behavioural implications of GLP-1 medications: A cross-sectional survey of adults using GLP-1 and dual GLP-1/GIP receptor agonists in the United States",
+  "authors": "Read D, Zadel A, Smith AC",
+  "journal": "Public health",
+  "date": "2026-12-05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142774/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-06"
+ },
+ {
+  "id": "pmid:43142454",
+  "title": "Association of clinical features and severity of anaphylaxis with serum tryptase levels in adolescents",
+  "authors": "Öztürk MB, Solakoğlu Küçükdoğru E, Ulusoy Severcan E, Şirin S",
+  "journal": "European journal of pediatrics",
+  "date": "2026-12-05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142454/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-06"
+ },
+ {
   "id": "pmid:43139249",
   "title": "Effects of a MyPlate-based intervention on muscle strength, function, and body composition in overweight and/or obese older adults, using the health belief model",
   "authors": "Jahromi EF, Kaveh MH, Karimi M, Akbarzadeh M",
@@ -874,6 +913,32 @@
   "added": "2026-11-25"
  },
  {
+  "id": "pmid:43141040",
+  "title": "Double aortic arch mimicking refractory asthma and cow's milk protein allergy in a young child: A multimodality imaging case report",
+  "authors": "Sedky Y, Farag Y, Hussein RS, Kamel TB",
+  "journal": "Radiology case reports",
+  "date": "2026-11-25",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141040/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-06"
+ },
+ {
+  "id": "pmid:43140741",
+  "title": "Efficacy and Safety of Oral GLP-1 Receptor Agonists for Weight Loss in Adults Without Diabetes: An Updated Meta-Analysis",
+  "authors": "Patel PG, Masood M, Chughtai MA, Masood Qureshi S et al.",
+  "journal": "Clinical medicine insights. Endocrinology and diabetes",
+  "date": "2026-11-25",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140741/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-06"
+ },
+ {
   "id": "pmid:43129167",
   "title": "The Robert Koch Institute's COVID-19 lessons learned process: managing the COVID-19 pandemic in Germany - social determinants, interactions with non-communicable diseases and long-term effects",
   "authors": "Loss J, Cohrdes C, Dragano N, Heidemann C et al.",
@@ -1405,6 +1470,32 @@
    "asthma + children"
   ],
   "added": "2026-11-22"
+ },
+ {
+  "id": "pmid:43141411",
+  "title": "Does pubertal stage modify the effect of exercise on insulin resistance? Current evidence and candidate mechanisms",
+  "authors": "Shuangshuang Y, Wei W, Shuting Y",
+  "journal": "Frontiers in endocrinology",
+  "date": "2026-11-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141411/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-06"
+ },
+ {
+  "id": "pmid:43140766",
+  "title": "Type 2-skewed atopic features in pediatric alopecia areata: evidence, candidate biomarkers, and treatment considerations in the JAK inhibitor era",
+  "authors": "Lyu S, Qu B, Wang Y, Li N et al.",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-11-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140766/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-06"
  },
  {
   "id": "pmid:43107066",
@@ -5053,6 +5144,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43141793",
+  "title": "Facilitators and barriers to participation in a cost-offset community supported agriculture program among Latine adults in Brooklyn, New York: A qualitative study",
+  "authors": "Lanza DV, Chan SWC, Layme C, Kourousias L et al.",
+  "journal": "Public health in practice (Oxford, England)",
+  "date": "2026-10-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141793/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-06"
+ },
+ {
   "id": "pmid:43097901",
   "title": "Therapeutic effects and mechanisms of betaine on airway inflammation in severe asthma",
   "authors": "Zhu D, Zeng Z, Li R, Wang H et al.",
@@ -5552,6 +5656,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43141027",
+  "title": "Comprehensive evaluation of the effects of mometasone furoate combined with montelukast or loratadine on symptom control, inflammatory cytokine profiles, and T-cell subset distributions in children with co-existing asthma and allergic rhinitis",
+  "authors": "Wang F, Guo Q, Chu J, Zhao X",
+  "journal": "Postepy dermatologii i alergologii",
+  "date": "2026-10-22",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141027/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-06"
+ },
+ {
   "id": "pmid:43135148",
   "title": "Is There a Cross-Generational Association between Air Pollution and Childhood Asthma?",
   "authors": "Sommar J, Meister K, Geels C, Frohn LM et al.",
@@ -5998,6 +6115,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43141010",
+  "title": "Predictors of hypertension among diabetics patients in Hawassa, Sidama, Ethiopia: Unmatched case control study",
+  "authors": "Alemu T, Engliz E, Yakob T, Sorato MM",
+  "journal": "Sage open chronic disease",
+  "date": "2026-10-17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43141010/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-06"
+ },
+ {
   "id": "pmid:42951785",
   "title": "Prenatal lifestyle associations with maternal and infant metabolic biomarkers: secondary analysis of the PEARS RCT",
   "authors": "Philippe K, Tiwari PS, Douglass AP, McAuliffe FM et al.",
@@ -6049,6 +6179,19 @@
    "asthma + adolescents"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43140902",
+  "title": "Telemedicine in Pediatric Asthma: A Narrative Review of Evidence, Technology, Implementation, and Equity",
+  "authors": "Soflaee M, Pourghasem M, Hosseini-Vajari A, Bahrami R et al.",
+  "journal": "Sage open pediatrics",
+  "date": "2026-10-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140902/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-06"
  },
  {
   "id": "pmid:43068078",
@@ -10096,6 +10239,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-28"
+ },
+ {
+  "id": "pmid:43140614",
+  "title": "Patterns and clinical outcomes of physical activity and sedentary behavior in U.S. adults",
+  "authors": "Nargesi AA, D'Souza V, Shnitzer T, Kadaifciu A et al.",
+  "journal": "npj digital public health",
+  "date": "2026-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140614/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-06"
  },
  {
   "id": "pmid:43116591",
