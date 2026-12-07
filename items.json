@@ -117,6 +117,58 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43145977",
+  "title": "Movement Behaviors and Sleep Patterns in Non-Obese Girls With Premature Adrenarche: A BEGRADE Study",
+  "authors": "Phan D, Augsburger P, Zingg T, Felser A et al.",
+  "journal": "The Journal of clinical endocrinology and metabolism",
+  "date": "2026-12-07",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145977/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pmid:43145224",
+  "title": "Exclusive Breastfeeding During the First Six Months of Life and Objectively Confirmed Asthma in Children with Sickle Cell Disease: A Multicenter Study in French Guiana",
+  "authors": "Bafunyembaka G, Nathan N, Nacher M, Mafema J et al.",
+  "journal": "Indian journal of pediatrics",
+  "date": "2026-12-07",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145224/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pmid:43144715",
+  "title": "Neighborhood Social Vulnerability and Pediatric Asthma Utilization in Hamilton County, Ohio",
+  "authors": "Sabnani R, Murphy R, Zhang Y, Beck A et al.",
+  "journal": "Hospital pediatrics",
+  "date": "2026-12-07",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144715/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pmid:43144805",
+  "title": "Socioeconomic Patterning of Different Wheeze Phenotypes: Two Population-Based Birth Cohorts",
+  "authors": "Inoue Y, Granell R, Fontanella S, de Moira AP et al.",
+  "journal": "Clinical and experimental allergy : journal of the British Society for Allergy and Clinical Immunology",
+  "date": "2026-12-06",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144805/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-07"
+ },
+ {
   "id": "pmid:43143169",
   "title": "Childhood Asthma and ADHD: A Prospective Study of Bidirectional Longitudinal Associations",
   "authors": "Grube C, Hernández-Lorca M, Kyvsgaard J, Sultan T et al.",
@@ -154,6 +206,19 @@
    "asthma + adolescents"
   ],
   "added": "2026-12-06"
+ },
+ {
+  "id": "PPR:PPR1386146",
+  "title": "Prenatal Exposure to Benzene, Toluene, Ethylbenzene, and Xylene and Respiratory Infections During the First Two Years of Life: Findings from a US Birth Cohort",
+  "authors": "Bah HAF, O'Leary BF, Sitarik AR, Leydet E, Huang Y, Johnson CC, Mor G, Ding J, Straughen JK, Cassidy-Bushrow AE.",
+  "journal": "medRxiv",
+  "date": "2026-12-05",
+  "url": "https://europepmc.org/article/PPR/PPR1386146",
+  "source": "Preprint",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-07"
  },
  {
   "id": "pmid:43139249",
@@ -3558,6 +3623,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43146063",
+  "title": "Behavioral and Familial Correlates of Obesity in School Children of Urban India",
+  "authors": "Yadav K, Gupta K, Upadhyay PS, Maheshwari S et al.",
+  "journal": "Cureus",
+  "date": "2026-11-05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146063/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-07"
  },
  {
   "id": "pmid:43131030",
@@ -7936,6 +8014,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43145345",
+  "title": "The impact of a randomized controlled trial of a lifestyle intervention on postpartum physical activity among predominantly Puerto Rican women with overweight and obesity: Proyecto Mamá",
+  "authors": "Wagner KA, Marcotte SP, Marcus BH, Pekow P et al.",
+  "journal": "BMC public health",
+  "date": "2026-09-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145345/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-07"
+ },
+ {
   "id": "pmid:42776700",
   "title": "Gastroesophageal Reflux Burden Before and After Exercise Challenge in Children with Poorly Controlled Asthma: A 48-Hour MII-pH Study",
   "authors": "Jedynak-Wąsowicz U, Jastrzębska I, Sładek M, Klim L et al.",
@@ -9992,6 +10083,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43144429",
+  "title": "microRNA-328-3P silencing alleviates airway inflammation in childhood asthma by targeting NF-kappaB-activating protein to the transcriptional activity of the NOTCH signaling pathway",
+  "authors": "Liao ZM, Guo JJ",
+  "journal": "Journal of physiology and pharmacology : an official journal of the Polish Physiological Society",
+  "date": "2026-08-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144429/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-07"
  },
  {
   "id": "pmid:42977522",
