@@ -117,6 +117,72 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43152675",
+  "title": "Fine mapping rhinovirus C replication, spread, and infected cell shedding in human airway epithelium",
+  "authors": "Miranda-Katz M, Wilson J, Devries M, Bochkov YA et al.",
+  "journal": "Journal of virology",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43152675/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "pmid:43152402",
+  "title": "The Epidemiology, Burden, and Risk Factors of Musculoskeletal and Lifestyle-Related Health Conditions in the Small-Scale Fishing Industry: A Scoping Review",
+  "authors": "Geldenhuys AG, Dutton M, Burgess T",
+  "journal": "Workplace health & safety",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43152402/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "pmid:43152375",
+  "title": "Overweight, obesity, and T2-low asthma endotypes: implications of emerging evidence",
+  "authors": "Peña-García PE, Han YY, Holguin F, Celedón JC",
+  "journal": "JCI insight",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43152375/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "pmid:43150702",
+  "title": "Outcomes and Asthma Control Following a Severe Exacerbation: An Observational Long-Term Follow-Up Cohort",
+  "authors": "Shirlow RH, Fitzgerald DA, Haggie S",
+  "journal": "Journal of paediatrics and child health",
+  "date": "2026-12-07",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150702/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "pmid:43148490",
+  "title": "Female Head-of-Household Status and Cardiovascular Risk Among Women in Argentina: Evidence from the National Survey of Risk Factors (2005-2018)",
+  "authors": "Cifalá F, Vivas R, Capriglioni C, Zerega PJ et al.",
+  "journal": "Archives of medical research",
+  "date": "2026-12-07",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148490/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-08"
+ },
+ {
   "id": "pmid:43145977",
   "title": "Movement Behaviors and Sleep Patterns in Non-Obese Girls With Premature Adrenarche: A BEGRADE Study",
   "authors": "Phan D, Augsburger P, Zingg T, Felser A et al.",
@@ -416,6 +482,32 @@
   "added": "2026-12-03"
  },
  {
+  "id": "pmid:43150440",
+  "title": "Circulating sphingosine-1-phosphate is associated with dynamic exercise-induced airway obstruction in pediatric asthma",
+  "authors": "Chen LC, Kuo HR, Tseng HM, Kuo ML et al.",
+  "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150440/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "pmid:43149208",
+  "title": "Predictors of physical activity and sedentary behavior in peripheral artery disease patients: A longitudinal study",
+  "authors": "Farah BQ, Kanegusuku H, Cunha PM, Silva GO et al.",
+  "journal": "Journal of vascular nursing : official publication of the Society for Peripheral Vascular Nursing",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149208/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-08"
+ },
+ {
   "id": "pmid:43135382",
   "title": "The PAC-D study: a survey of knowledge, attitude, and practice of Thai pediatricians on asthma control assessment and inhaler device selection in children",
   "authors": "Srichaisawat P, Rianteerasak P",
@@ -713,6 +805,19 @@
    "asthma + children"
   ],
   "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43149401",
+  "title": "Airway epithelial memory after early-life viral infection: Implications for recurrent wheeze and childhood asthma",
+  "authors": "Corvol H, Bigot J, Nathan N, Prevost B et al.",
+  "journal": "Paediatric respiratory reviews",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43149401/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-08"
  },
  {
   "id": "pmid:43112972",
@@ -1327,6 +1432,32 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-25"
+ },
+ {
+  "id": "pmid:43151649",
+  "title": "Airway management in the intermittently obstructed airway: a narrative review of obstructive fibrinous tracheal pseudomembranes, inhaled foreign bodies and intraluminal airway tumours",
+  "authors": "Paternò DS, La Via L, Maniaci A, Lentini M et al.",
+  "journal": "Frontiers in medicine",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151649/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "pmid:43151421",
+  "title": "Beyond screen time: the Digital Lifestyle Triad as a framework for integrating physical activity, dietary behavior, and the digital food environment in obesity prevention",
+  "authors": "Jiaqiyu H, Li W",
+  "journal": "Frontiers in nutrition",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151421/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-08"
  },
  {
   "id": "pmid:43116158",
@@ -8014,6 +8145,20 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43150339",
+  "title": "Comparison of the psychometric properties of the Afaan Oromo versions of the EQ-5D-Y-3L and EQ-5D-Y-5L in Ethiopia",
+  "authors": "Takele GM, Welie AG, Åström M, Bacha T et al.",
+  "journal": "Health and quality of life outcomes",
+  "date": "2026-09-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150339/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-08"
+ },
+ {
   "id": "pmid:43145345",
   "title": "The impact of a randomized controlled trial of a lifestyle intervention on postpartum physical activity among predominantly Puerto Rican women with overweight and obesity: Proyecto Mamá",
   "authors": "Wagner KA, Marcotte SP, Marcus BH, Pekow P et al.",
@@ -10215,6 +10360,20 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43152486",
+  "title": "Spatiotemporal Trends of Immune-Mediated Inflammatory Disease Burden in Children and Adolescents Aged 0-19 Years",
+  "authors": "Gao YC, Yin W, Hu X, Zhao CX et al.",
+  "journal": "Archives of rheumatology",
+  "date": "2026-07-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43152486/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-08"
+ },
+ {
   "id": "pmid:42999848",
   "title": "Severe Exacerbation Trajectories After Inhaled Corticosteroid Initiation in Young Children With Asthma: A Longitudinal Quasi-Experimental Study",
   "authors": "Owora AH, Jiang B, Shah Y",
@@ -10343,6 +10502,20 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-28"
+ },
+ {
+  "id": "pmid:43148044",
+  "title": "[Study of bronchodilator response using two different formulas in children and adolescents with asthma]",
+  "authors": "Pury S, Saranz RJ, Lozano NA, Visconti P et al.",
+  "journal": "Medicina",
+  "date": "2026-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148044/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-08"
  },
  {
   "id": "pmid:43140614",
