@@ -117,6 +117,58 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43154652",
+  "title": "Social determinants of health and their association with behavioural and cardiometabolic risk indicators in middle and later life: a cross-sectional study from the Tehran Lipid and Glucose Study",
+  "authors": "Izadi N, Mohseni P, Mataji-Amirroud M, Niknam M et al.",
+  "journal": "BMJ open",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154652/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
+ },
+ {
+  "id": "pmid:43154494",
+  "title": "Severity of Respiratory Syncytial Virus Lower Respiratory Tract Infection and Recurrent Wheezing Within One Year in Children Aged 1-24 Months: A Retrospective Cohort Study",
+  "authors": "He J, Gao Y, Zhou J",
+  "journal": "Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154494/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-09"
+ },
+ {
+  "id": "pmid:43154152",
+  "title": "Chronic Stress, Obesity, and Cardiometabolic Risk: Current Evidence and Emerging Insights",
+  "authors": "Zhang K, Sheng S, Hartman LK, Sun X et al.",
+  "journal": "Hormone and metabolic research = Hormon- und Stoffwechselforschung = Hormones et metabolisme",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154152/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
+ },
+ {
+  "id": "pmid:43153014",
+  "title": "Socioeconomic inequalities in the prevalence of type 2 diabetes in 28 European countries in 2021-2022",
+  "authors": "Trapé-Ubeda J, Bosque-Prous M, Goday A, Muntaner C et al.",
+  "journal": "Diabetologia",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153014/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "pmid:43152675",
   "title": "Fine mapping rhinovirus C replication, spread, and infected cell shedding in human airway epithelium",
   "authors": "Miranda-Katz M, Wilson J, Devries M, Bochkov YA et al.",
@@ -156,6 +208,19 @@
   "added": "2026-12-08"
  },
  {
+  "id": "PPR:PPR1387325",
+  "title": "Hypertension and diabetes control among beneficiaries of a doorstep NCD care programme in Tamil Nadu, India: a community-based cross-sectional study",
+  "authors": "Ganeshkumar P, Nambirajan MK, Ayyasamy L, Saravanakumar D, Masilamani J, Sakthivel S, Kumar V, Sathar FAA, Vijay A, Nagarajan R, Ramalingam A, Rajendran DK, Viswanathan V, Paramasivam V, Thandapani V, Rajendran V, Jeemon P, Thankappan KR, Ali MK, Mahal A, McPake B, Chambers J, Absetz P, Thirunavukkarasu S, Nabil AM, Shrestha A, Selvam JM, Haregu T, Oldenburg B.",
+  "journal": "Research Square",
+  "date": "2026-12-08",
+  "url": "https://europepmc.org/article/PPR/PPR1387325",
+  "source": "Preprint",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "pmid:43150702",
   "title": "Outcomes and Asthma Control Following a Severe Exacerbation: An Observational Long-Term Follow-Up Cohort",
   "authors": "Shirlow RH, Fitzgerald DA, Haggie S",
@@ -164,8 +229,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43150702/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-08"
  },
@@ -287,6 +352,19 @@
   "added": "2026-12-07"
  },
  {
+  "id": "pmid:43157818",
+  "title": "Obesity management strategies: from lifestyle and pharmacotherapy to surgery",
+  "authors": "Van Gaal LF, Dirinck EL",
+  "journal": "European heart journal supplements : journal of the European Society of Cardiology",
+  "date": "2026-12-04",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43157818/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "pmid:43139249",
   "title": "Effects of a MyPlate-based intervention on muscle strength, function, and body composition in overweight and/or obese older adults, using the health belief model",
   "authors": "Jahromi EF, Kaveh MH, Karimi M, Akbarzadeh M",
@@ -298,6 +376,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-05"
+ },
+ {
+  "id": "pmid:43154182",
+  "title": "Maternal Dysosmobacter welbionis J115T supplementation: sex-specific offspring outcomes",
+  "authors": "Petitfils C, Puel A, Delzenne NM, Van Hul M et al.",
+  "journal": "Beneficial microbes",
+  "date": "2026-12-03",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154182/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-09"
  },
  {
   "id": "pmid:43138395",
@@ -456,6 +547,19 @@
   "added": "2026-12-04"
  },
  {
+  "id": "pmid:43153550",
+  "title": "Determinants of First-Line Therapy Nonresponse in Children With Critical Asthma: A Retrospective Observational Cohort Study",
+  "authors": "van den Berg S, Markhorst DG, Maitland-van der Zee AH, van Woensel JBM et al.",
+  "journal": "Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies",
+  "date": "2026-12-02",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153550/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "pmid:43123709",
   "title": "Resting Heart Rate as an Undervalued Biomarker in Preventive Cardiology: Reappraising Its Prognostic Role Relative to Body Mass Index",
   "authors": "Luedde M, Liu SX, Dissman R, Kostev K et al.",
@@ -480,6 +584,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43153225",
+  "title": "Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial",
+  "authors": "Bonet C, Nadal-Zaragoza N, Castro-Espin C, Pernas S et al.",
+  "journal": "JAMA network open",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153225/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
  },
  {
   "id": "pmid:43150440",
@@ -938,6 +1055,19 @@
   "added": "2026-11-29"
  },
  {
+  "id": "pmid:43157241",
+  "title": "Central obesity and associated factors among patients with type 2 diabetes mellitus in Northwest Ethiopia: A cross-sectional study",
+  "authors": "Wassie YA, Asfaw MY, Tessema GM, Worku GB et al.",
+  "journal": "Obesity pillars",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43157241/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "pmid:43122269",
   "title": "Differences in Gut Microbiota and Metabolite Profiles Between Paediatric Allergic Rhinitis and Combined Allergic Rhinitis-Asthma Syndrome: A Preliminary Cross-Sectional Study",
   "authors": "Pan JQ, Guo Y, Pan ZZ, Lu MP et al.",
@@ -1015,6 +1145,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-28"
+ },
+ {
+  "id": "pmid:43155542",
+  "title": "Sedentary behavior, physical activity, and cardiovascular risk in midlife-a cross-sectional study from the Scania targeted health dialogues",
+  "authors": "Lahti A, Säterö S, Stenman E, Grundberg A et al.",
+  "journal": "BMC primary care",
+  "date": "2026-11-26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155542/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
  },
  {
   "id": "pmid:43108562",
@@ -1237,6 +1380,47 @@
    "asthma + socioeconomic status"
   ],
   "added": "2026-11-26"
+ },
+ {
+  "id": "pmid:43157164",
+  "title": "Context-dependent roles of TRIM33/TIF1γ in disease: from molecular features and disease expression profiles to clinical translation",
+  "authors": "Liu X, Xu J, Liu S, Li Y et al.",
+  "journal": "Frontiers in cell and developmental biology",
+  "date": "2026-11-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43157164/",
+  "source": "PubMed",
+  "tags": [
+   "musculoskeletal disorders + asthma"
+  ],
+  "added": "2026-12-09"
+ },
+ {
+  "id": "pmid:43157100",
+  "title": "Determinants of pediatric asthma exacerbations: a narrative review of environmental and clinical risk factors",
+  "authors": "Chatziantoniou A, Vantarakis A",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-11-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43157100/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-09"
+ },
+ {
+  "id": "pmid:43156516",
+  "title": "Mediterranean diet adherence and cardiometabolic markers in prepubertal children with metabolically healthy obesity",
+  "authors": "Catena-Granados N, Carrillo-Fernández P, Vilches-Pérez A, Diaz-Ruiz J et al.",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-11-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43156516/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-09"
  },
  {
   "id": "pmid:43101540",
@@ -1588,6 +1772,20 @@
    "asthma + adolescents"
   ],
   "added": "2026-11-23"
+ },
+ {
+  "id": "pmid:43154977",
+  "title": "Prevalence, severity, and associated factors of allergic rhinitis among children and adolescents in Taiwan: A Global Asthma Network Phase I study",
+  "authors": "Su KW, Yeh KW, Yan DC, Ou LS et al.",
+  "journal": "Pediatrics and neonatology",
+  "date": "2026-11-21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154977/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-09"
  },
  {
   "id": "pmid:43107317",
@@ -8153,8 +8351,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43150339/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-08"
  },
@@ -9446,6 +9644,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43155105",
+  "title": "Chronic disease vulnerability in Ukraine during armed conflict",
+  "authors": "Bukhari MH, Sikder IU, Pavlova I, Fiedler N et al.",
+  "journal": "Communications medicine",
+  "date": "2026-08-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155105/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + socioeconomic status"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "pmid:43053149",
   "title": "Nutritional status and dietary profile of people living with HIV/AIDS in three care sites of the Mbouda Health District, West Cameroon",
   "authors": "Pagning Ngankeu AL, Maffo Tazoho G, Epock Nguia TU, Moyo Tachoum JR et al.",
@@ -10368,8 +10579,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43152486/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-08"
  },
@@ -10504,6 +10715,19 @@
   "added": "2026-11-28"
  },
  {
+  "id": "pmid:43156139",
+  "title": "Associations of Etiologies and Comorbidities With Bronchiectasis in Children",
+  "authors": "Önal ZE, Hepkaya E, Akıcı N, Balık R et al.",
+  "journal": "Pediatrics international : official journal of the Japan Pediatric Society",
+  "date": "2026-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43156139/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "pmid:43148044",
   "title": "[Study of bronchodilator response using two different formulas in children and adolescents with asthma]",
   "authors": "Pury S, Saranz RJ, Lozano NA, Visconti P et al.",
@@ -10512,8 +10736,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43148044/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-08"
  },
