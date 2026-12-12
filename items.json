@@ -91,6 +91,34 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43172366",
+  "title": "Asthma remission and persistence in a nationwide cohort of 800,000 Danish children",
+  "authors": "Vollmond AV, Rastogi D, Halvard Hansen ES, Brustad N et al.",
+  "journal": "The Journal of allergy and clinical immunology",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172366/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "pmid:43172222",
+  "title": "Obesity- and age-dependent genetic regulation of the plasma proteome in children and adolescents",
+  "authors": "Thielemann R, Stinson SE, Huang Y, Holm LA et al.",
+  "journal": "Cell genomics",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172222/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-12"
+ },
+ {
   "id": "pmid:43171401",
   "title": "Association between Body Mass Index and Multidomain Cognitive Performance in Medical Students: An Analytical Cross-sectional Study",
   "authors": "Yoosuf JM, Devi MRR",
@@ -115,6 +143,33 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-11"
+ },
+ {
+  "id": "PPR:PPR1390638",
+  "title": "Traffic-related air pollution and allergic rhinitis and rhinoconjunctivitis symptoms among adolescents in Bojanala Platinum District, South Africa",
+  "authors": "Rapanyane¹ MLM, Bhuda M, Wichmann¹ J, Ustinavičienė² R, Shirinde¹ J.",
+  "journal": "Research Square",
+  "date": "2026-12-11",
+  "url": "https://europepmc.org/article/PPR/PPR1390638",
+  "source": "Preprint",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "PPR:PPR1390504",
+  "title": "Multidimensional adaptations to supervised exercise during chemotherapy in a patient with Hodgkin lymphoma: a longitudinal case study from the EDONOLA randomized controlled trial",
+  "authors": "Morante-Sainz I, Tous-Espelosin M, Rituerto-Zeberio MM, Zeberio-Etxetxipia I, Olazabal-Eizagirre I, Leturiaga-Lersundi S, Letamendi-Madariaga G, Corres P, Mendibil-Esquisabel B, Etxaniz-Oses J, Maldonado-Martin S.",
+  "journal": "Research Square",
+  "date": "2026-12-11",
+  "url": "https://europepmc.org/article/PPR/PPR1390504",
+  "source": "Preprint",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-12"
  },
  {
   "id": "PPR:PPR1389414",
@@ -268,8 +323,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43169057/",
   "source": "PubMed",
   "tags": [
-   "asthma + physical activity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + physical activity"
   ],
   "added": "2026-12-11"
  },
@@ -352,6 +407,19 @@
    "asthma + children"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43173427",
+  "title": "Polygenic risk and family history of lung diseases and diabetes in relation to hospital-diagnosed influenza and COVID-19: a population-based cohort study",
+  "authors": "Zwawi A, Swärd P, Zöller B, Melander O et al.",
+  "journal": "Respiratory research",
+  "date": "2026-12-08",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173427/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-12"
  },
  {
   "id": "pmid:43154652",
@@ -548,6 +616,33 @@
    "asthma + children"
   ],
   "added": "2026-12-07"
+ },
+ {
+  "id": "pmid:43175528",
+  "title": "Dietary Sugar and Supplement Use in Children with Asthma and Allergic Disease: A Case-Control Study",
+  "authors": "Prendergast C, Brożek G, Borek A, Chrapkiewicz-Knebel B et al.",
+  "journal": "Journal of clinical medicine",
+  "date": "2026-12-05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175528/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "pmid:43173747",
+  "title": "CrossFit(®) for Health Promotion and Sustained Physical Activity: A Conceptual Decision-Support Framework for Individualized Exercise Management",
+  "authors": "Rios MJ, Cardoso R, Fernandes RJ",
+  "journal": "Healthcare (Basel, Switzerland)",
+  "date": "2026-12-05",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173747/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-12"
  },
  {
   "id": "pmid:43143169",
@@ -836,6 +931,19 @@
   "added": "2026-12-03"
  },
  {
+  "id": "pmid:43177708",
+  "title": "High-intensity interval training to improve symptoms and exercise capacity in deployment-related respiratory disease: a pilot study of feasibility",
+  "authors": "Forbes LM, Cillay J, Brown MB, Bull TM et al.",
+  "journal": "Annals of medicine",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43177708/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-12"
+ },
+ {
   "id": "pmid:43166977",
   "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: Executive Summary and Key Changes. From Population Evidence to Personalized Asthma Care",
   "authors": "Reddel HK, Allan K, Bacharier LB, Bonini M et al.",
@@ -844,8 +952,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43166977/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-11"
  },
@@ -1317,6 +1425,19 @@
    "asthma + children"
   ],
   "added": "2026-11-29"
+ },
+ {
+  "id": "pmid:43174400",
+  "title": "Age-Related Sarcopenia: Pathogenesis, Biomedical Concepts, Bioanalytical Challenges and Proteomic Biomarker Discovery",
+  "authors": "Dowling P, Swandulla D, Ohlendieck K",
+  "journal": "Diagnostics (Basel, Switzerland)",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43174400/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-12"
  },
  {
   "id": "pmid:43157241",
@@ -1958,6 +2079,32 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-25"
+ },
+ {
+  "id": "pmid:43175150",
+  "title": "Obesity and Glaucoma: The Emerging Role of Metabolic Dysregulation",
+  "authors": "Martucci A, Rosa R, Aiello F, Mancino R et al.",
+  "journal": "Journal of clinical medicine",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175150/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "pmid:43175130",
+  "title": "Examining the Obesity-Chronic Rhinosinusitis Axis: Associations, Mechanisms, and Impact of Weight Loss",
+  "authors": "Thatte S, Jiang N, Elisha DH, Chaaban MR",
+  "journal": "Journal of clinical medicine",
+  "date": "2026-11-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175130/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-12"
  },
  {
   "id": "pmid:43151649",
