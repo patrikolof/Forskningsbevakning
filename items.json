@@ -91,6 +91,58 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43180416",
+  "title": "Low birth weight and childhood respiratory diseases: a nationwide birth cohort study",
+  "authors": "Nishiguchi R, Namba F",
+  "journal": "Pediatric research",
+  "date": "2026-12-12",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180416/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "pmid:43179550",
+  "title": "Atopic Disease Prevalence by Nativity, Citizenship, and Years of Residence in the United States",
+  "authors": "Vaidyula VR, Alishala M, Karadottir HL, Ungar B et al.",
+  "journal": "Dermatology (Basel, Switzerland)",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43179550/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "pmid:43178771",
+  "title": "Increasing Screening for Adrenal Insufficiency in Persistent Asthma: A Quality Improvement Project",
+  "authors": "Ulrich L, Lahoti A, Bowden S, Shell R et al.",
+  "journal": "Pediatric quality & safety",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178771/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "pmid:43178769",
+  "title": "Improving Attendance in a Prediabetes Clinic: A Quality Improvement Report",
+  "authors": "Adams G, Hines L, Ajayi O, Foster C et al.",
+  "journal": "Pediatric quality & safety",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178769/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-13"
+ },
+ {
   "id": "pmid:43172366",
   "title": "Asthma remission and persistence in a nationwide cohort of 800,000 Danish children",
   "authors": "Vollmond AV, Rastogi D, Halvard Hansen ES, Brustad N et al.",
@@ -112,9 +164,9 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43172222/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
+   "asthma + adolescents",
    "asthma + children",
-   "asthma + adolescents"
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-12"
  },
@@ -153,8 +205,8 @@
   "url": "https://europepmc.org/article/PPR/PPR1390638",
   "source": "Preprint",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-12"
  },
@@ -626,8 +678,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43175528/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-12"
  },
@@ -1425,6 +1477,19 @@
    "asthma + children"
   ],
   "added": "2026-11-29"
+ },
+ {
+  "id": "pmid:43178260",
+  "title": "Integrated analysis of the nasal microbiome and host transcriptome uncovers host-microbe associations across asthma and asthma medications",
+  "authors": "Yoon Y, Chun Y, Zhang L, Grishina G et al.",
+  "journal": "Frontiers in immunology",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178260/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-13"
  },
  {
   "id": "pmid:43174400",
