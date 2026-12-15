@@ -91,6 +91,151 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43186182",
+  "title": "Vitamin D in pediatric asthma: biomarker, modifier, or treatment?",
+  "authors": "Fidalgo Dourado C, da Silva Alves C, Morais-Almeida M",
+  "journal": "Current opinion in allergy and clinical immunology",
+  "date": "2026-12-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186182/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + children"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43186231",
+  "title": "Developmental Trajectory of Reinforcement Pathology as a Mechanism for the Development of Obesity During Childhood: Protocol for a Cohort Sequential Design",
+  "authors": "Carr KA, Hite MJ, Dobiesz OJ, Gailor M et al.",
+  "journal": "JMIR research protocols",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186231/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43185988",
+  "title": "Drink more, sleep less: Applying compositional data analysis to investigate day-to-day associations between alcohol use and 24-hour movement behaviors",
+  "authors": "Courtney JB, Bobashev GV",
+  "journal": "PloS one",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43185988/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43185203",
+  "title": "Nasal Airway T Helper 1-High Transcriptomic Profiles and Viral Abundance in Youths With Asthma",
+  "authors": "Gaietto KM, Yue M, Han YY, Liu T et al.",
+  "journal": "JAMA pediatrics",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43185203/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43185202",
+  "title": "Airway Endotypes and Treatment Responses in Pediatric Emergency Department Asthma Exacerbations",
+  "authors": "Navanandan N, Jackson ND, Everman JL, Pruesse E et al.",
+  "journal": "JAMA pediatrics",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43185202/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43184883",
+  "title": "Effects of Metabolic Bariatric Surgery on Bronchial Asthma Remission, Control, and Lung Function in Patients with Obesity: A Systematic Review and Meta-analysis with GRADE Assessment",
+  "authors": "Tawfik AM, Waleed S, Al Rouh F, El-Mezayen MY et al.",
+  "journal": "Obesity surgery",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43184883/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43184842",
+  "title": "Prevalence and Associated Factors for Hypertension, Hyperglycemia, and Hypercholesterolemia Across Six Selected South and Southeast Asian Countries: Evidence from WHO STEPS Surveys",
+  "authors": "Hasan MN, Islam R, Shanta S, Ahmed NU et al.",
+  "journal": "Journal of epidemiology and global health",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43184842/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43183044",
+  "title": "The Association Between US State Per Capita Public Health Funding and Obesity Prevalence: A Multilevel, Ecological Path Analysis",
+  "authors": "Were JM, Liu SY, Smith BT, Cook DM et al.",
+  "journal": "Public health reports (Washington, D.C. : 1974)",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43183044/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43181532",
+  "title": "Spacer/valved holding chamber design for bronchodilator delivery in children with asthma or wheezing: a systematic review and meta-analysis",
+  "authors": "Alhweeshel JKH, Almarri A, Murad M, Alenezi RT et al.",
+  "journal": "European journal of pediatrics",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43181532/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43182316",
+  "title": "Healthcare Use for Pediatric Asthma in Southern California During 2014-2020: A 7-Year Analysis by Insurance Type, Language, and Ethnicity",
+  "authors": "Jenkins BN, Fung C, Duran NM, Berardi V et al.",
+  "journal": "Health science reports",
+  "date": "2026-12-13",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182316/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43181037",
+  "title": "School Nurses' Perspectives in Implementing the School-Based Asthma Therapy (SBAT) Program: A Qualitative Study",
+  "authors": "Pengpala K, Musmulyono M, Walsh A, Thomas J et al.",
+  "journal": "The Journal of school nursing : the official publication of the National Association of School Nurses",
+  "date": "2026-12-13",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43181037/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-15"
+ },
+ {
   "id": "pmid:43180416",
   "title": "Low birth weight and childhood respiratory diseases: a nationwide birth cohort study",
   "authors": "Nishiguchi R, Namba F",
@@ -981,6 +1126,45 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43184560",
+  "title": "Abstract Supplement: Biomarkers",
+  "authors": "Groves JW, Bot VA, Ding DY, Nicholas J et al.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43184560/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43183352",
+  "title": "Abstract Supplement: Biomarkers",
+  "authors": "Zhang B, LaCroix AZ, Resnick S, Nguyen S et al.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43183352/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43182149",
+  "title": "Impact of Air Pollution on Severity and Treatment Response for Pediatric Acute Asthma Exacerbations",
+  "authors": "Kelchtermans J, Hamlington KL, Hagopian E, Brinton JT et al.",
+  "journal": "Pediatric pulmonology",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182149/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-15"
  },
  {
   "id": "pmid:43177708",
