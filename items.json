@@ -91,6 +91,45 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43191752",
+  "title": "Differentiating individual and community level factors associated with diabetes mellitus in Lesotho",
+  "authors": "Tsehay CT, Demissie KA, Sema FD, Jejaw M et al.",
+  "journal": "PloS one",
+  "date": "2026-12-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191752/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43191595",
+  "title": "Type-2 mediated and pre-existing autophagy facilitates RV-A16 infection in airway epithelial cells",
+  "authors": "Liao B, Wei Q, Bochkov YA, St Croix C et al.",
+  "journal": "JCI insight",
+  "date": "2026-12-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191595/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43191226",
+  "title": "Early Noninvasive Positive Pressure Ventilation in Critical Pediatric Asthma: Single-Center Retrospective Study, 2018-2020",
+  "authors": "Julian JA, Zlotolow ME, Haque MR, Karsies TJ et al.",
+  "journal": "Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies",
+  "date": "2026-12-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191226/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "pmid:43186182",
   "title": "Vitamin D in pediatric asthma: biomarker, modifier, or treatment?",
   "authors": "Fidalgo Dourado C, da Silva Alves C, Morais-Almeida M",
@@ -99,10 +138,76 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43186182/",
   "source": "PubMed",
   "tags": [
+   "asthma + children",
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pmid:43188858",
+  "title": "The Role of Lipidomics in Elucidating the Mechanisms Linking Childhood Malnutrition to Later-Life Metabolic Risk: A Narrative Review",
+  "authors": "Olga L, Thompson D, Abera M, Kerac M et al.",
+  "journal": "Nutrition bulletin",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188858/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43187391",
+  "title": "Why economics matters for children's health: a practical guide for paediatric researchers",
+  "authors": "Cromb D, Toffolutti V, Jones D, Cornaglia F",
+  "journal": "Archives of disease in childhood. Education and practice edition",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187391/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43187224",
+  "title": "Early-life risk prediction of childhood asthma an individual participant data meta-analysis of 135000 children",
+  "authors": "Karramass T, Avraam D, van Klaveren D, Ballester F et al.",
+  "journal": "The European respiratory journal",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187224/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43187029",
+  "title": "Extreme Heat and Pediatric Asthma Disparities: From Airway Biology to Environmental Justice",
+  "authors": "Kazi AN, Crooks C, Leibel S",
+  "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187029/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43186360",
+  "title": "Recommendations of the SP2A (French paediatric society of pneumology and allergology) for the management of asthma (excluding asthma attacks) in children aged 6 to 12 years-short text",
+  "authors": "Lejeune S, Wanin S, Amat F, Lezmi G et al.",
+  "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186360/",
+  "source": "PubMed",
+  "tags": [
    "asthma + overweight | obesity",
    "asthma + children"
   ],
-  "added": "2026-12-15"
+  "added": "2026-12-16"
  },
  {
   "id": "pmid:43186231",
@@ -139,8 +244,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43185203/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-15"
  },
@@ -208,6 +313,19 @@
    "asthma + children"
   ],
   "added": "2026-12-15"
+ },
+ {
+  "id": "PPR:PPR1392226",
+  "title": "Within-Child Coordination of Nasal and Throat Microbiota Change After Asthma Exacerbation: A Reanalysis of Public 16S Data with a COPD Comparison",
+  "authors": "Alao JO, Kumar A, Silveyra P.",
+  "journal": "Access Microbiology",
+  "date": "2026-12-14",
+  "url": "https://europepmc.org/article/PPR/PPR1392226",
+  "source": "Preprint",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
  },
  {
   "id": "pmid:43182316",
@@ -1128,6 +1246,45 @@
   "added": "2026-12-03"
  },
  {
+  "id": "pmid:43190282",
+  "title": "Asthma in adults and adolescents: redefining the role of short-acting beta(2) agonists",
+  "authors": "Rigby D, Montgomery B",
+  "journal": "Australian prescriber",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43190282/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43190267",
+  "title": "Asthma in children: update on diagnosis and management",
+  "authors": "Jones T",
+  "journal": "Australian prescriber",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43190267/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43188738",
+  "title": "Psychological Intimate Partner Violence and Children's Asthma: The ELFE Cohort",
+  "authors": "Bailhache M, Melchior M, El-Khoury F, Chazelas E et al.",
+  "journal": "Pediatric pulmonology",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43188738/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "pmid:43184560",
   "title": "Abstract Supplement: Biomarkers",
   "authors": "Groves JW, Bot VA, Ding DY, Nicholas J et al.",
@@ -1530,6 +1687,32 @@
    "asthma + children"
   ],
   "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43190036",
+  "title": "Association of carbohydrate intake with glycemic variability in adults with central or general obesity: distinguishing within-and between-person effects using CGM",
+  "authors": "Zhang X, Wang J, He Z, Zhang Z et al.",
+  "journal": "Frontiers in nutrition",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43190036/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43189518",
+  "title": "Dermatophagoides pteronyssinus-specific immunoglobulin E intensity and multimodal airway function in pediatric asthma",
+  "authors": "Wang B, Lin J, Liang Q, Liu X et al.",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43189518/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-16"
  },
  {
   "id": "pmid:43149401",
