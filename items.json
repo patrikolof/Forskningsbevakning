@@ -104,6 +104,58 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43199741",
+  "title": "Breast Cancer among Women in Tunisia: insights for Cancer Education in Low- and Middle-Income Countries",
+  "authors": "Khiari H, Mziou E, Gara E, Osman M et al.",
+  "journal": "Journal of cancer education : the official journal of the American Association for Cancer Education",
+  "date": "2026-12-17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199741/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "pmid:43198863",
+  "title": "DNA methylation in the HLA-DPA1/HLA-DPB1 region links early-life air pollutant exposure to childhood asthma",
+  "authors": "Chun Y, Zhang L, Grishina G, Grishin A et al.",
+  "journal": "The Journal of allergy and clinical immunology",
+  "date": "2026-12-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198863/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "pmid:43198512",
+  "title": "School- and Community-Based Intervention Increased Physical Activity and Decreased Screen Time in Children From High-Risk Families in Europe: Findings From the Feel4Diabetes Study",
+  "authors": "Argyropoulou M, Karaglani E, Vitoratou DI, Arnaoutis G et al.",
+  "journal": "Journal of physical activity & health",
+  "date": "2026-12-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198512/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "pmid:43197204",
+  "title": "Smartphone-Derived Daily Mobility and Within-Person Mood Variation Over 3 Weeks in Young Adults: Intensive Longitudinal Observational Study Using Ecological Momentary Assessment and Passive Sensing",
+  "authors": "Afrin D, Stengel A, Zipfel S, Schmitz N",
+  "journal": "JMIR formative research",
+  "date": "2026-12-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43197204/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-17"
+ },
+ {
   "id": "pmid:43196499",
   "title": "Impact of Our Environment on Cardiovascular Health: From the Microbiome to Global Climate Change",
   "authors": "Beveridge E, Dicken FW, Edelson C, Brown M et al.",
@@ -156,6 +208,19 @@
   "added": "2026-12-16"
  },
  {
+  "id": "PPR:PPR1395827",
+  "title": "Non-Attendance at Virtual and In-person Outpatient Appointments Among Children and Young People with a History of Asthma: an Observational Study",
+  "authors": "Kerr GK, Hayhoe BWJ, Neves AL.",
+  "journal": "medRxiv",
+  "date": "2026-12-16",
+  "url": "https://europepmc.org/article/PPR/PPR1395827",
+  "source": "Preprint",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-17"
+ },
+ {
   "id": "pmid:43193308",
   "title": "Trends in fatal, near-fatal asthma and uncontrolled asthma in children and young people in England: retrospective cohort study",
   "authors": "Konradsen JR",
@@ -190,8 +255,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43192588/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-16"
  },
@@ -1051,6 +1116,19 @@
   "added": "2026-12-07"
  },
  {
+  "id": "pmid:43198143",
+  "title": "Effects of physical activity and obesity on survival of breast cancer patients: 10-year follow-up results of the randomized BREX (Breast Cancer and Exercise) study",
+  "authors": "Vehmanen LK, Kellokumpu-Lehtinen PI, Huovinen RL, Penttinen HM et al.",
+  "journal": "European journal of cancer (Oxford, England : 1990)",
+  "date": "2026-12-06",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198143/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-17"
+ },
+ {
   "id": "pmid:43144805",
   "title": "Socioeconomic Patterning of Different Wheeze Phenotypes: Two Population-Based Birth Cohorts",
   "authors": "Inoue Y, Granell R, Fontanella S, de Moira AP et al.",
@@ -1167,6 +1245,20 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-05"
+ },
+ {
+  "id": "pmid:43197688",
+  "title": "Development of a Physical Intervention for Black Girls with Asthma and Their Mothers: Protocol for a Feasibility Study",
+  "authors": "Cavalier A, Langer S, Luna J, Salvo D et al.",
+  "journal": "Biopsychosocial science and medicine",
+  "date": "2026-12-03",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43197688/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + physical activity",
+   "asthma + children"
+  ],
+  "added": "2026-12-17"
  },
  {
   "id": "pmid:43154182",
@@ -1390,6 +1482,19 @@
   "added": "2026-12-03"
  },
  {
+  "id": "pmid:43199049",
+  "title": "ANíMATE mHealth app for guidance on weight loss in adults with obesity: A randomized controlled trial",
+  "authors": "Cuixart G, Cobo A, Iniesta-Chamorro JM, Tapia-Galisteo J et al.",
+  "journal": "Endocrinologia, diabetes y nutricion",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199049/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-17"
+ },
+ {
   "id": "pmid:43195115",
   "title": "Central adiposity and an exploratory adapted estimated glucose disposal rate score in pediatric asthma: analyses in United States and Chinese children",
   "authors": "Zhang Y, Gou E, Zou Y, Li Q",
@@ -1424,9 +1529,9 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43194807/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
+   "asthma + adolescents",
    "asthma + children",
-   "asthma + adolescents"
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-16"
  },
@@ -8674,6 +8779,19 @@
    "asthma + socioeconomic status"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43200249",
+  "title": "Physical activity, sedentary behaviour and weight status in first-year university students: A cross-sectional study in Spain",
+  "authors": "DeAsís-Fernández F, Mijarra-Murillo JJ, García-González M, Martín-Martínez C et al.",
+  "journal": "Journal of bodywork and movement therapies",
+  "date": "2026-10-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43200249/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-17"
  },
  {
   "id": "pmid:43164553",
