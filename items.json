@@ -104,6 +104,72 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43212796",
+  "title": "Incretin Signaling and Exercise Physiology: Bridging Past Discoveries and Future Directions",
+  "authors": "Chambers TL, Serrano N",
+  "journal": "Physiological genomics",
+  "date": "2026-12-18",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212796/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "pmid:43211848",
+  "title": "Associations of Early-Life Skin Barrier Function, Tobacco Smoke Exposure, and Allergy Risk",
+  "authors": "DeVore SB, Williams L, Hammonds M, Grashel B et al.",
+  "journal": "The Journal of allergy and clinical immunology",
+  "date": "2026-12-18",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211848/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "pmid:43210853",
+  "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial",
+  "authors": "Daley AJ, Graham H, Wang Y, Bleich SN et al.",
+  "journal": "PLoS medicine",
+  "date": "2026-12-18",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210853/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "pmid:43210586",
+  "title": "High-intensity interval training research in adolescent health, 2008-2025: A bibliometric and scientometric analysis of research hotspots, thematic evolution, and collaboration networks",
+  "authors": "Yang L, Morazuki SR, Chen W",
+  "journal": "Medicine",
+  "date": "2026-12-18",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210586/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "pmid:43209662",
+  "title": "Risk of non-adherence to asthma treatment in children and adolescents",
+  "authors": "Lima AOA, Matsumoto FY, Mallozi MC, Morato V et al.",
+  "journal": "Revista paulista de pediatria : orgao oficial da Sociedade de Pediatria de Sao Paulo",
+  "date": "2026-12-18",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43209662/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "pmid:43208441",
   "title": "Prevalence of Overweight/Obesity and Associated Factors Among Lactating Mothers in Bahir Dar City, Northwest Ethiopia: A Community-Based Cross-Sectional Study, October-November 2019",
   "authors": "Derseh HA, Melaku S, Endalifer ML, Estifanose F et al.",
@@ -1664,6 +1730,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43210045",
+  "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+  "authors": "Cherkasov NS, Kolykhalov IV",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210045/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-19"
  },
  {
   "id": "pmid:43208646",
@@ -9263,6 +9342,19 @@
    "asthma + overweight | obesity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43210349",
+  "title": "Sleep duration and lipid profile in children with obesity",
+  "authors": "de Azevedo DC, Brandão JM, Cortes C, Paravidino VB et al.",
+  "journal": "Eating and weight disorders : EWD",
+  "date": "2026-09-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210349/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-19"
  },
  {
   "id": "pmid:43036415",
