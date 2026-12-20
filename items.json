@@ -104,6 +104,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43216245",
+  "title": "Sex-specific body-composition profiling with phase angle and skeletal muscle mass-to-weight ratio in young adults: A cross-sectional pilot study",
+  "authors": "Otsuka A, Sato M, Saito T",
+  "journal": "Nutrition and health",
+  "date": "2026-12-19",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216245/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
+ },
+ {
   "id": "pmid:43212796",
   "title": "Incretin Signaling and Exercise Physiology: Bridging Past Discoveries and Future Directions",
   "authors": "Chambers TL, Serrano N",
@@ -164,10 +177,23 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43209662/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-19"
+ },
+ {
+  "id": "pmid:43214005",
+  "title": "Sociodemographic Factors and Dietary Habits: A Cross-Sectional Study Among Students of Two Public Universities in the Colombian Caribbean",
+  "authors": "Buendía-Lara DE, Doria Castro AJ, Vargas González CJ, Bru-Cordero OE et al.",
+  "journal": "Journal of nutrition and metabolism",
+  "date": "2026-12-17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214005/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
  },
  {
   "id": "pmid:43208441",
@@ -246,6 +272,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-18"
+ },
+ {
+  "id": "pmid:43214020",
+  "title": "Yoga for Management of Chronic Conditions in the United States: Prevalence and Trends From the National Health Interview Survey (2002 to 2022)",
+  "authors": "O'Neil L, Plank E, Ouimet E, Basu S et al.",
+  "journal": "Global advances in integrative medicine and health",
+  "date": "2026-12-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214020/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + physical activity"
+  ],
+  "added": "2026-12-20"
  },
  {
   "id": "pmid:43201787",
@@ -376,6 +415,19 @@
    "asthma + children"
   ],
   "added": "2026-12-17"
+ },
+ {
+  "id": "pmid:43214042",
+  "title": "A comparative study of blood viscosity levels in obese and non-obese students of the faculty of medicine and health sciences, Krida Wacana Christian University (UKRIDA) in 2024-2025",
+  "authors": "Kurniawan LL, Putri NSS, Edward H, Sari DP et al.",
+  "journal": "Journal of public health research",
+  "date": "2026-12-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214042/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
  },
  {
   "id": "pmid:43201903",
@@ -510,6 +562,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-16"
+ },
+ {
+  "id": "pmid:43216350",
+  "title": "The growing burden of type 2 diabetes in Bangladesh: A 30-year systematic analysis of the Global Burden of Disease study (1990-2021)",
+  "authors": "Wahiduzzaman M, Islam MS, Azam S, Moni MA et al.",
+  "journal": "Diabetes & metabolic syndrome",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43216350/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
  },
  {
   "id": "pmid:43188858",
@@ -1432,6 +1497,19 @@
   "added": "2026-12-07"
  },
  {
+  "id": "pmid:43213927",
+  "title": "Sarcopenic obesity among middle-aged and older adults in Bengbu, China: prevalence and associated factors",
+  "authors": "Song Y, Yao L, Liu R, Huang X et al.",
+  "journal": "Frontiers in public health",
+  "date": "2026-12-04",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43213927/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
+ },
+ {
   "id": "pmid:43157818",
   "title": "Obesity management strategies: from lifestyle and pharmacotherapy to surgery",
   "authors": "Van Gaal LF, Dirinck EL",
@@ -1730,6 +1808,84 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-03"
+ },
+ {
+  "id": "pmid:43215779",
+  "title": "Abstract Supplement: Public Health",
+  "authors": "Heimuli T, Kauwe JS, Ridge PG, Tavana JP",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43215779/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "id": "pmid:43215584",
+  "title": "Abstract Supplement: Public Health",
+  "authors": "Wang X, Samieri C, Allen NB, Stephen JJ et al.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43215584/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "id": "pmid:43215563",
+  "title": "Abstract Supplement: Public Health",
+  "authors": "Nye C, Kisoli A, Anderson GS, Mkubila A et al.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43215563/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "id": "pmid:43215491",
+  "title": "Abstract Supplement: Public Health",
+  "authors": "Espeland M, Neiberg R, Carmichael OT, Yasar S et al.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43215491/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "id": "pmid:43215234",
+  "title": "Abstract Supplement: Public Health",
+  "authors": "Souza-Talarico J, Hansen M, Ashida S, Newman L et al.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43215234/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "id": "pmid:43215196",
+  "title": "Abstract Supplement: Public Health",
+  "authors": "Flores-Vázquez JF, de Jesus Angulo-Moreno A, Flores-Castillo NL, Barrón-Velázquez E et al.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "date": "2026-12-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43215196/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
  },
  {
   "id": "pmid:43210045",
@@ -2410,6 +2566,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-30"
+ },
+ {
+  "id": "pmid:43217250",
+  "title": "Development and usability evaluation of a pediatric AR application",
+  "authors": "Al-Naimi S, Ahmed A, Ajhar M, Hkmat Obied S et al.",
+  "journal": "Digital health",
+  "date": "2026-11-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43217250/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-20"
  },
  {
   "id": "pmid:43121693",
@@ -3786,6 +3955,19 @@
    "asthma + overweight | obesity"
   ],
   "added": "2026-11-20"
+ },
+ {
+  "id": "pmid:43215037",
+  "title": "Cardiovascular Longevity Medicine: From Established Prevention to Investigational Gerotherapeutics",
+  "authors": "Muoghalu CG, Tralagba U, Ohiri J, Ibukun VS et al.",
+  "journal": "Cureus",
+  "date": "2026-11-18",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43215037/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-20"
  },
  {
   "id": "pmid:43129482",
