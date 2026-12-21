@@ -104,6 +104,45 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43219332",
+  "title": "Physical activity among Korean adolescents: trends and associated factors based on the Korea Youth Risk Behavior Survey",
+  "authors": "Kim D, Choi Y, Kim Y, Park S et al.",
+  "journal": "Osong public health and research perspectives",
+  "date": "2026-12-21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43219332/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "pmid:43218858",
+  "title": "Limited and targeted use of the General Practice Physical Activity Questionnaire in English primary care: a population-based study, 2006-25",
+  "authors": "Davies LE, Sinclair DR, Spiers GF, Todd C et al.",
+  "journal": "Journal of public health (Oxford, England)",
+  "date": "2026-12-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43218858/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "pmid:43217858",
+  "title": "Multimodal wearable sensor fusion and explainable edge artificial intelligence for early detection of asthma exacerbations: a scoping review",
+  "authors": "Devanandan P, Puvvada RC, Dhurke R, Naredla M et al.",
+  "journal": "International journal of medical informatics",
+  "date": "2026-12-19",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43217858/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-21"
+ },
+ {
   "id": "pmid:43216245",
   "title": "Sex-specific body-composition profiling with phase angle and skeletal muscle mass-to-weight ratio in young adults: A cross-sectional pilot study",
   "authors": "Otsuka A, Sato M, Saito T",
@@ -3741,6 +3780,19 @@
    "asthma + children"
   ],
   "added": "2026-11-21"
+ },
+ {
+  "id": "pmid:43219543",
+  "title": "Patterns of Paediatric Wheeze and Asthma Admissions and Repeat Hospital Use in Hull: A Retrospective Cohort Study With Implications for Integrated Care",
+  "authors": "Abdalla M, Irshad S, Abdullahi A, Abdallah R et al.",
+  "journal": "Cureus",
+  "date": "2026-11-19",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43219543/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-21"
  },
  {
   "id": "pmid:43135591",
@@ -9291,6 +9343,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43218529",
+  "title": "Protocol for the development of a culturally tailored cancer prevention workshop for community health workers: ORBIT phase I study in Somali and Oromo communities",
+  "authors": "Wu IHC, Bista S, Ali A, Ahmed R",
+  "journal": "Pilot and feasibility studies",
+  "date": "2026-10-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43218529/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-21"
+ },
+ {
   "id": "pmid:43200249",
   "title": "Physical activity, sedentary behaviour and weight status in first-year university students: A cross-sectional study in Spain",
   "authors": "DeAsís-Fernández F, Mijarra-Murillo JJ, García-González M, Martín-Martínez C et al.",
@@ -9524,6 +9589,32 @@
    "asthma + overweight | obesity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43218541",
+  "title": "Adherence to three EAT‑Lancet diet indices and progression to advanced cardiovascular‑kidney‑metabolic syndrome: a Middle Eastern cohort study with mediation by insulin resistance and inflammation",
+  "authors": "Kamrani F, Imannezhad M, Sepehrinia M, Etesami E et al.",
+  "journal": "Nutrition & metabolism",
+  "date": "2026-09-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43218541/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "pmid:43218459",
+  "title": "Sex-specific associations of physical activity and sedentary time with obesity: a longitudinal study in China",
+  "authors": "Cao H, Li Y, Dong X, Wang X et al.",
+  "journal": "BMC public health",
+  "date": "2026-09-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43218459/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-21"
  },
  {
   "id": "pmid:43210349",
