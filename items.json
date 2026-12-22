@@ -104,6 +104,59 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43224151",
+  "title": "Cardiometabolic disease: molecular networks, pathway-directed therapies, and precision care",
+  "authors": "Wang C, Zhou F, Sun T, Liu L et al.",
+  "journal": "Molecular biomedicine",
+  "date": "2026-12-22",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224151/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "pmid:43220016",
+  "title": "Beyond short stature: the hidden burden of obesity in achondroplasia",
+  "authors": "Soodhana D, Cocca A",
+  "journal": "Journal of pediatric endocrinology & metabolism : JPEM",
+  "date": "2026-12-22",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43220016/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "pmid:43225701",
+  "title": "Visual analogue scale for symptom assessment in children and adolescents with asthma: a narrative review of 40 years of evidence",
+  "authors": "Ciprandi G, Tosca MA",
+  "journal": "ERJ open research",
+  "date": "2026-12-21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43225701/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "pmid:43223514",
+  "title": "Associated factors of pincer morphology in 3,986 early adolescents: a multi-ethnic population-based study in the Netherlands (Generation R)",
+  "authors": "Chen D, Boel F, de Vos-Jakobs S, van Klij P et al.",
+  "journal": "Osteoarthritis and cartilage",
+  "date": "2026-12-21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223514/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-22"
+ },
+ {
   "id": "pmid:43219332",
   "title": "Physical activity among Korean adolescents: trends and associated factors based on the Korea Youth Risk Behavior Survey",
   "authors": "Kim D, Choi Y, Kim Y, Park S et al.",
@@ -1126,6 +1179,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-11"
+ },
+ {
+  "id": "pmid:43225138",
+  "title": "General and abdominal obesity as modifiers of associations between physical activity and the atherogenic index of plasma and triglyceride-glucose index in Korean adults",
+  "authors": "Park JS, Kim S",
+  "journal": "Preventive medicine reports",
+  "date": "2026-12-09",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43225138/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-22"
  },
  {
   "id": "pmid:43169057",
@@ -9291,6 +9357,19 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43224326",
+  "title": "The effect of asthma and its medication on dental caries in children: a systematic review and meta-analysis",
+  "authors": "Tefera AT, Moges AM, Abate BJ, Anteneh M et al.",
+  "journal": "BMC oral health",
+  "date": "2026-10-03",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224326/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-22"
+ },
+ {
   "id": "pmid:42968994",
   "title": "Asthma Control in Children Followed in a Tertiary Pediatric Pulmonology Clinic: A Real-World Observational Study",
   "authors": "Toliopoulos F, Messaritakis K, Bizakis M, Giachoudis A et al.",
@@ -9341,6 +9420,19 @@
    "asthma + socioeconomic status"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43224309",
+  "title": "Improving the implementation of an adolescent obesity prevention intervention in under-resourced schools",
+  "authors": "Nie Y, Tan Q, Son P, Yang P et al.",
+  "journal": "BMC public health",
+  "date": "2026-10-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43224309/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-22"
  },
  {
   "id": "pmid:43218529",
@@ -13005,71 +13097,6 @@
   "source": "PubMed",
   "tags": [
    "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42921475",
-  "title": "Bidirectional Relationships among Physical Activity, Cardiorespiratory Fitness, BMI z-Score, and Percent Body Fat in Adolescents: A Longitudinal Exploratory Study",
-  "authors": "Ling J, Xie Y, Varpaei HA, Robbins LB",
-  "journal": "Critical public health",
-  "date": "2026-01-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42921475/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42858228",
-  "title": "Individualising biologic therapy for paediatric severe asthma: A comparative review of all five approved agents, real-world evidence, and a biomarker-guided clinical decision algorithm",
-  "authors": "Yao X, Yu Y",
-  "journal": "Therapeutic advances in respiratory disease",
-  "date": "2026-01-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42858228/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42816370",
-  "title": "Relationship between BMI-SDS trajectories and childhood asthma: a prospective cohort study from the Japan Environment and Children's Study",
-  "authors": "Akaike S, Sakuragi T, Ishitsuka K, Suga R et al.",
-  "journal": "Environmental health and preventive medicine",
-  "date": "2026-01-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42816370/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42751907",
-  "title": "[Research progress on the microbiota-immune-metabolism axis in childhood obesity-related asthma]",
-  "authors": "Xiao SC, Zhang F",
-  "journal": "Zhongguo dang dai er ke za zhi = Chinese journal of contemporary pediatrics",
-  "date": "2026-01-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42751907/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42613881",
-  "title": "[Comorbid chronic diseases among advanced schistosomiasis patients in Suzhou City]",
-  "authors": "Shi Q, Hu Y, Wu J, Dai N",
-  "journal": "Zhongguo xue xi chong bing fang zhi za zhi = Chinese journal of schistosomiasis control",
-  "date": "2025-08-19",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42613881/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity"
   ],
   "added": "2026-11-10"
  }
