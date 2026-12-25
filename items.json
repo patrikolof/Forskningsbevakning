@@ -130,6 +130,45 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43240752",
+  "title": "Identification of MicroRNA Biomarkers for Exercise-Induced Symptoms in Pediatric Asthma",
+  "authors": "Hadikhani P, Chen Z, Kho AT, Ban GY et al.",
+  "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+  "date": "2026-12-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240752/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "PPR:PPR1402390",
+  "title": "FTO and MC4R Variants, Dietary Energy Intake, and Metabolic Syndrome in Indonesian Malay Adults",
+  "authors": "Puspasari A, Maharani C, Fitri AD, Perkasa TAB, Halim R, Amatullah A.",
+  "journal": "Research Square",
+  "date": "2026-12-24",
+  "url": "https://europepmc.org/article/PPR/PPR1402390",
+  "source": "Preprint",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "pmid:43240937",
+  "title": "Wheeze-related and asthma-related healthcare trajectories in children: a population-based study identifying recurrence trajectories using Quebec administrative data",
+  "authors": "Longo C, Ducharme FM, Forget A, Blais L",
+  "journal": "BMJ open respiratory research",
+  "date": "2026-12-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240937/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-25"
+ },
+ {
   "id": "pmid:43235896",
   "title": "Caesarean Delivery and Rate of Asthma in Childhood: Practice Change for Breech Deliveries in Denmark",
   "authors": "Hansen FR, Linneberg A, Pedersen DC, Schoos AM et al.",
@@ -177,8 +216,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43230965/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-24"
  },
@@ -612,6 +651,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-18"
+ },
+ {
+  "id": "pmid:43241213",
+  "title": "Can we cure asthma or at least induce remission?",
+  "authors": "Bush A",
+  "journal": "Paediatric respiratory reviews",
+  "date": "2026-12-16",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241213/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-25"
  },
  {
   "id": "pmid:43227818",
@@ -1476,8 +1528,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43236424/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-24"
  },
@@ -3339,6 +3391,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-25"
+ },
+ {
+  "id": "pmid:43237936",
+  "title": "Adapted Physical Activity Before Delayed Breast Reconstruction: Physical Performance and Anthropometric Outcomes",
+  "authors": "Pernaton L, Toumi C, Dammacco MA, Heinemann M et al.",
+  "journal": "Diseases (Basel, Switzerland)",
+  "date": "2026-11-25",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43237936/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-25"
  },
  {
   "id": "pmid:43163752",
@@ -13033,71 +13098,6 @@
   "source": "PubMed",
   "tags": [
    "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42625509",
-  "title": "Pediatric Mild Asthma: Bridging Current Gaps to Improve Future Care",
-  "authors": "Santamaria F, Fontanella C, Borrelli M",
-  "journal": "Pediatric pulmonology",
-  "date": "2026-08-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42625509/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42598784",
-  "title": "Unhealthy food consumption and asthma in children and adolescents",
-  "authors": "Lisik D, Lin Q, Russo MD, Goksör E et al.",
-  "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
-  "date": "2026-08-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42598784/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42596896",
-  "title": "Whooping cough hospitalisations among patients with chronic conditions: a retrospective analysis of incidence and costs, France, 2008 to 2020",
-  "authors": "Vargas-Zambrano JC, Arnaud M, Antunes A, Karzazi K et al.",
-  "journal": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
-  "date": "2026-08-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42596896/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42987669",
-  "title": "Integrating obesity education into physiotherapy curricula: A European survey of current practice",
-  "authors": "Davis ME, O'Donoghue G, Kosińska E, Verboven K et al.",
-  "journal": "Physiotherapy",
-  "date": "2026-07-31",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42987669/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42614068",
-  "title": "Exploring the periodontal health status and level of matrix metalloproteinases in patients with interstitial lung disease: a case control study",
-  "authors": "Hirkane PS, Verma UP, Verma AK, Rastogi P et al.",
-  "journal": "Monaldi archives for chest disease = Archivio Monaldi per le malattie del torace",
-  "date": "2026-07-31",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42614068/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + socioeconomic status"
   ],
   "added": "2026-11-10"
  }
