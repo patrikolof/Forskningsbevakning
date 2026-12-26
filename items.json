@@ -39,6 +39,34 @@
   "added": "2026-11-30"
  },
  {
+  "id": "pmid:43242371",
+  "title": "Association of Overweight/Obesity With Adverse Outcomes in Children Hospitalized for Asthma",
+  "authors": "Castellanos MB, Gabbay JM, Islamovic F, Perez JM et al.",
+  "journal": "Pediatric pulmonology",
+  "date": "2027-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242371/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + children"
+  ],
+  "added": "2026-12-26"
+ },
+ {
+  "id": "pmid:43242350",
+  "title": "Association Between Antibiotic Use in Acute Bronchiolitis and Childhood Asthma Inception",
+  "authors": "Ben-Shitrit I, Greenberg D, Kristal E, Beigelman A et al.",
+  "journal": "Pediatric pulmonology",
+  "date": "2027-01-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242350/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + socioeconomic status",
+   "asthma + children"
+  ],
+  "added": "2026-12-26"
+ },
+ {
   "id": "pmid:43170608",
   "title": "Metabolic Risk Profile Among Older Adults: A Community-Based Cross-Sectional Study",
   "authors": "Sajitha J, Suman VB, Nayanatara AK, Asraque S et al.",
@@ -128,6 +156,32 @@
    "asthma + overweight | obesity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "PPR:PPR1402784",
+  "title": "Lifestyle Patterns of Young Adult Trainees in Sri Lanka: A Cross-Sectional Study on Diet and Physical Activity",
+  "authors": "Hallaj A, Wickramasekara H.",
+  "journal": "Research Square",
+  "date": "2026-12-25",
+  "url": "https://europepmc.org/article/PPR/PPR1402784",
+  "source": "Preprint",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-26"
+ },
+ {
+  "id": "pmid:43241699",
+  "title": "Physical activity and obesity before breast cancer diagnosis and breast cancer survival and recurrence in the Breast Cancer Now Generations Study",
+  "authors": "Brayley MB, Jones ME, Gunter MJ, Tsilidis KK et al.",
+  "journal": "Cancer epidemiology",
+  "date": "2026-12-24",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241699/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-26"
  },
  {
   "id": "pmid:43240752",
@@ -13046,58 +13100,6 @@
   "source": "PubMed",
   "tags": [
    "asthma + children"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42958181",
-  "title": "Health4Life: a digital intervention to promote healthy diet and movement behaviours from the start of life: protocol for a hybrid effectiveness-implementation study",
-  "authors": "Alexandrou C, Golsäter M, Löf M, Hesketh KD et al.",
-  "journal": "BMC public health",
-  "date": "2026-08-03",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42958181/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42958128",
-  "title": "Association of breakfast frequency with blood pressure, waist circumference, physical activity, and sedentary behavior among Brazilian adolescents",
-  "authors": "Saraiva BTC, Tebar WR, Prado WL, Furuta DT et al.",
-  "journal": "BMC public health",
-  "date": "2026-08-03",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42958128/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:43144429",
-  "title": "microRNA-328-3P silencing alleviates airway inflammation in childhood asthma by targeting NF-kappaB-activating protein to the transcriptional activity of the NOTCH signaling pathway",
-  "authors": "Liao ZM, Guo JJ",
-  "journal": "Journal of physiology and pharmacology : an official journal of the Polish Physiological Society",
-  "date": "2026-08-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43144429/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + children"
-  ],
-  "added": "2026-12-07"
- },
- {
-  "id": "pmid:42977522",
-  "title": "A rare late presentation of restrictive cor triatriatum sinister in a 14-year-old male mimicking refractory asthma",
-  "authors": "Acar Alkan BB, Doğan E, Tuncer ON, Vuran G et al.",
-  "journal": "Cardiology in the young",
-  "date": "2026-08-01",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977522/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
   ],
   "added": "2026-11-10"
  }
