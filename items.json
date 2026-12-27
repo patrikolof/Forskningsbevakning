@@ -47,8 +47,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43242371/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-26"
  },
@@ -61,8 +61,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43242350/",
   "source": "PubMed",
   "tags": [
-   "asthma + socioeconomic status",
-   "asthma + children"
+   "asthma + children",
+   "asthma + socioeconomic status"
   ],
   "added": "2026-12-26"
  },
@@ -156,6 +156,45 @@
    "asthma + overweight | obesity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43243298",
+  "title": "Ecological momentary assessment of eating behaviour, physical activity and sleep in children and adolescents: implications for population health monitoring - a scoping review protocol",
+  "authors": "Barata MF, Hocevar A, Schienkiewitz A, Blume M et al.",
+  "journal": "BMJ open",
+  "date": "2026-12-26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243298/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-27"
+ },
+ {
+  "id": "pmid:43243121",
+  "title": "Response to Wang et al.'s \"Physical activity and psoriasis severity: does treatment status influence the association?\"",
+  "authors": "Andersen CSB, Näslund-Koch C, Løvendorf MB, Skov L",
+  "journal": "Journal of the American Academy of Dermatology",
+  "date": "2026-12-26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243121/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-27"
+ },
+ {
+  "id": "pmid:43242746",
+  "title": "Neighborhood Opportunity and Asthma-Related Acute Care Utilization Among Children in New York State",
+  "authors": "Gabbay JM, Fazzari MJ, Bajaj BVM, Levano SR et al.",
+  "journal": "Annals of the American Thoracic Society",
+  "date": "2026-12-26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43242746/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-27"
  },
  {
   "id": "PPR:PPR1402784",
@@ -13060,46 +13099,6 @@
   "tags": [
    "asthma + children",
    "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42652340",
-  "title": "Nutritional Status, Abdominal Obesity, and Predictors of BMI Categories Among Community-Dwelling Older Adults in Southern Thailand: A Cross-Sectional Study",
-  "authors": "Jaraeprapal U, Chumpunuch P, Boonrodchu A, Pantong U et al.",
-  "journal": "International journal of environmental research and public health",
-  "date": "2026-08-05",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42652340/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity",
-   "asthma + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42958179",
-  "title": "Childhood obesity governance in Qatar: a policy and legal benchmarking analysis against international child rights and WHO frameworks",
-  "authors": "Alisi M",
-  "journal": "BMC public health",
-  "date": "2026-08-04",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42958179/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42958219",
-  "title": "Age and sex modify the association between secondhand smoke exposure and self-reported asthma in school-aged children (6-11 years): a cross-sectional study from NHANES 2005-2020",
-  "authors": "Xiao S, Hu T, Du C, Bai L et al.",
-  "journal": "BMC public health",
-  "date": "2026-08-03",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42958219/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + children"
   ],
   "added": "2026-11-10"
  }
