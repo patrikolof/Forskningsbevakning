@@ -1161,8 +1161,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43249770/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-29"
  },
@@ -1463,8 +1463,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43247149/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-29"
  },
@@ -1477,8 +1477,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43246963/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-29"
  },
@@ -8894,10 +8894,10 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43246437/",
   "source": "PubMed",
   "tags": [
+   "asthma + children",
    "asthma + overweight | obesity",
    "asthma + physical activity",
-   "overweight | obesity + physical activity",
-   "asthma + children"
+   "overweight | obesity + physical activity"
   ],
   "added": "2026-12-29"
  },
