@@ -5,7 +5,8 @@ Läser sökningar från searches.txt, frågar PubMed och Europe PMC (preprints),
 sparar nya träffar och skriver:
   docs/index.html  (sida med filter)
   docs/feed.xml    (RSS)
-samt mejlar nya träffar om SMTP_* och NOTIFY_EMAIL är satta.
+samt mejlar en veckosammanställning av nya träffar (MAIL_DAY, standard måndag)
+om SMTP_* och NOTIFY_EMAIL är satta. Manuella körningar i GitHub mejlar direkt.
 """
 import html, json, os, smtplib, ssl, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -18,6 +19,7 @@ MAX_RESULTS = 100
 SITE_URL = os.getenv('SITE_URL', '')          # t.ex. https://namn.github.io/repo/
 NOTIFY_EMAIL = os.getenv('NOTIFY_EMAIL')      # mottagare
 NEW_BADGE_DAYS = 7
+MAIL_DAY = int(os.getenv('MAIL_DAY') or 0)    # veckodag för mejl: 0 = måndag ... 6 = söndag (UTC)
 
 OUT = Path('docs'); OUT.mkdir(exist_ok=True)
 SEEN, ITEMS, SEARCHES = Path('seen.json'), Path('items.json'), Path('searches.txt')
@@ -212,7 +214,7 @@ def write_rss(items):
 def send_mail(new):
     host, user, pw = os.getenv('SMTP_HOST'), os.getenv('SMTP_USER'), os.getenv('SMTP_PASS')
     if not (NOTIFY_EMAIL and host and user and pw):
-        return
+        return False
     by = {}
     for i in new:
         for t in i['tags']:
@@ -227,7 +229,7 @@ def send_mail(new):
                         f'<span style="color:#5d6b68;font-size:13px">{esc(i["authors"])} · <i>{esc(i["journal"])}</i> · {esc(i["date"])}</span></p>')
     link = f'<p><a href="{esc(SITE_URL)}">Öppna sidan</a></p>' if SITE_URL else ''
     m = EmailMessage()
-    m['Subject'] = f'{len(new)} nya artiklar i bevakningen'
+    m['Subject'] = f'Veckans nya artiklar: {len(new)} st'
     m['From'], m['To'] = user, NOTIFY_EMAIL
     m.set_content('\n'.join(text))
     m.add_alternative('<div style="font:15px/1.5 system-ui,sans-serif;max-width:640px">'
@@ -240,6 +242,7 @@ def send_mail(new):
         s = smtplib.SMTP(host, port); s.starttls(context=ctx)
     with s:
         s.login(user, pw); s.send_message(m)
+    return True
 
 
 def main():
@@ -272,16 +275,29 @@ def main():
             by_id[id_]['tags'] = sorted(set(by_id[id_]['tags']) | set(i['tags']))
         elif id_ not in seen:
             i['added'] = today
+            i['pending_mail'] = True               # väntar på nästa veckomejl
             by_id[id_] = i; new.append(i)
     items = sorted(by_id.values(), key=lambda i: (i['date'], i['id']), reverse=True)[:1000]
     labels = [s['label'] for s in searches]
 
     SEEN.write_text(json.dumps(sorted(seen | set(found))))
-    ITEMS.write_text(json.dumps(items, ensure_ascii=False, indent=1))
     write_html(items, labels); write_rss(items)
-    if new:
-        send_mail(new)
-    print(f'{len(new)} nya, {len(items)} totalt, {errors} fel')
+
+    # Mejl: en gång i veckan (eller vid manuell körning) med allt som tillkommit sedan sist.
+    pending = [i for i in items if i.get('pending_mail')]
+    mail_now = datetime.now(timezone.utc).weekday() == MAIL_DAY or os.getenv('GITHUB_EVENT_NAME') == 'workflow_dispatch'
+    mailed = 0
+    if pending and mail_now:
+        try:
+            if send_mail(pending):
+                for i in pending:
+                    i.pop('pending_mail', None)
+                mailed = len(pending)
+        except Exception as e:                     # behåll väntande, försök igen nästa gång
+            print(f'Varning: mejlet kunde inte skickas: {e}', file=sys.stderr)
+    ITEMS.write_text(json.dumps(items, ensure_ascii=False, indent=1))
+    print(f'{len(new)} nya, {len(items)} totalt, {errors} fel, {mailed} mejlade '
+          f'({len(pending) - mailed} väntar på veckomejlet)')
 
 
 if __name__ == '__main__':
