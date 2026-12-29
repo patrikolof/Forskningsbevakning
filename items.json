@@ -158,6 +158,58 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43250063",
+  "title": "Obesity and arterial hypertension among adults in urban Zambia and Zimbabwe",
+  "authors": "Ndanga AM, Chihota BV, Shamu T, Muula G et al.",
+  "journal": "PLOS global public health",
+  "date": "2026-12-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250063/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43245239",
+  "title": "Household Air Pollution and Childhood Asthma and Wheeze: A Systematic Review and Meta-Analysis",
+  "authors": "Xuan H, Zhang D, Chen K, Wang L et al.",
+  "journal": "JAMA pediatrics",
+  "date": "2026-12-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245239/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43244775",
+  "title": "The Levels of Metals in Children and Risks of Allergic Diseases: A Systematic Review and Meta-Analysis",
+  "authors": "Wang J, Tan F, Yin J, Sun M et al.",
+  "journal": "Journal of paediatrics and child health",
+  "date": "2026-12-28",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43244775/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43250111",
+  "title": "Lifestyle behaviors in Dutch MEN1 patients compared with the general population",
+  "authors": "Bogaards M, Pieterman CRC, Valk GD, Dekkers OM et al.",
+  "journal": "Endocrine oncology (Bristol, England)",
+  "date": "2026-12-26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43250111/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-29"
+ },
+ {
   "id": "pmid:43243298",
   "title": "Ecological momentary assessment of eating behaviour, physical activity and sleep in children and adolescents: implications for population health monitoring - a scoping review protocol",
   "authors": "Barata MF, Hocevar A, Schienkiewitz A, Blume M et al.",
@@ -247,6 +299,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-25"
+ },
+ {
+  "id": "pmid:43245409",
+  "title": "A Multicomponent Lifestyle Intervention With Home-Based Self-Monitoring eHealth System to Improve Metabolic and Psychosomatic Health in Older Adults: A Randomized Controlled Trial",
+  "authors": "Cheung KSL, Lau BHP, Leung AYM",
+  "journal": "American journal of lifestyle medicine",
+  "date": "2026-12-23",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245409/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-29"
  },
  {
   "id": "pmid:43240937",
@@ -339,6 +404,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-23"
+ },
+ {
+  "id": "pmid:43248744",
+  "title": "The Coexistence of Asthma, Rhinitis and Eczema from 8 to 28 Years of Age",
+  "authors": "Almqvist L, Andersson M, Backman H, Rönmark E et al.",
+  "journal": "Journal of asthma and allergy",
+  "date": "2026-12-22",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43248744/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
  },
  {
   "id": "pmid:43236259",
@@ -1062,6 +1140,46 @@
   "added": "2026-12-16"
  },
  {
+  "id": "pmid:43249815",
+  "title": "Internalized weight stigma and physical activity among adolescents in mainland China: a systematic review and meta-analysis",
+  "authors": "Yin YH, Wang J, Zhang QL",
+  "journal": "Frontiers in public health",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43249815/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43249770",
+  "title": "Association of obesity/overweight with the improvement of spirometric parameters in children with asthma following anti-asthma treatment",
+  "authors": "Wang L, Zhang P, Tang W, Zou P et al.",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43249770/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43249753",
+  "title": "Trends and correlates of overweight and obesity among primary school-aged children in Macao: repeated cross-sectional surveillance from 2005 to 2020",
+  "authors": "Wang C, Chen J, Zhao D, Chen X et al.",
+  "journal": "Frontiers in public health",
+  "date": "2026-12-14",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43249753/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-29"
+ },
+ {
   "id": "pmid:43216350",
   "title": "The growing burden of type 2 diabetes in Bangladesh: A 30-year systematic analysis of the Global Burden of Disease study (1990-2021)",
   "authors": "Wahiduzzaman M, Islam MS, Azam S, Moni MA et al.",
@@ -1322,6 +1440,73 @@
    "asthma + children"
   ],
   "added": "2026-12-13"
+ },
+ {
+  "id": "pmid:43247288",
+  "title": "Omalizumab-associated adverse events in pediatric asthma: a FAERS study using comparators with the same reported drug role",
+  "authors": "Cui J, Wang Z, Wang Y, Dai Q et al.",
+  "journal": "Frontiers in pharmacology",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43247288/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43247149",
+  "title": "Body mass index, spirometry-derived small-airway dysfunction, and total IgE in children with allergic rhinitis and asthma: a retrospective cross-sectional study",
+  "authors": "Xue Y, Song D, Zhu Y, Li Y",
+  "journal": "Frontiers in medicine",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43247149/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43246963",
+  "title": "\"When I'm stressed, breathing gets hard, which makes it worse\" anxiety, fear and avoidance in pediatric asthma: a qualitative study",
+  "authors": "Ehrén U, Ingvarsson S, Almqvist C, Lundgren T et al.",
+  "journal": "Frontiers in pediatrics",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246963/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43246763",
+  "title": "Metabolic regulation of pulmonary inflammasomes in obesity: cell context and evidence gaps",
+  "authors": "Shen Y, Xu YN, Fan Z, Chen W et al.",
+  "journal": "Frontiers in immunology",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246763/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43246459",
+  "title": "Editorial: Long-term sequalae of childhood obesity",
+  "authors": "Day AS, Holly JMP, Kristjansson D, Radovick S et al.",
+  "journal": "Frontiers in endocrinology",
+  "date": "2026-12-11",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246459/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-29"
  },
  {
   "id": "pmid:43179550",
@@ -1875,6 +2060,19 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-09"
+ },
+ {
+  "id": "pmid:43249383",
+  "title": "Health-promoting lifestyle behaviors among healthcare workers and health-science students in Middle Eastern countries: A systematic review",
+  "authors": "Ait Hssain A, Fawzy Hassan I, Salimi-Bani M, Vahedian-Azimi A",
+  "journal": "International journal of nursing studies advances",
+  "date": "2026-12-07",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43249383/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-29"
  },
  {
   "id": "pmid:43164525",
@@ -3248,6 +3446,19 @@
    "asthma + children"
   ],
   "added": "2026-11-29"
+ },
+ {
+  "id": "pmid:43245820",
+  "title": "Long-term health outcomes among individuals exposed to the World Trade Center disaster as children: results from the World Trade Center Health Registry (2003-04 to 2020-21)",
+  "authors": "Sisti JS, Carroll C, Minnig MC, Metzler J",
+  "journal": "Frontiers in public health",
+  "date": "2026-11-27",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245820/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
  },
  {
   "id": "pmid:43195755",
@@ -8675,6 +8886,22 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43246437",
+  "title": "Obesity Management in Autistic Adults: Toward a Neurodiversity-Informed Approach",
+  "authors": "Rao N, Wadford A",
+  "journal": "Autism in adulthood",
+  "date": "2026-10-21",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246437/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity",
+   "asthma + physical activity",
+   "overweight | obesity + physical activity",
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
+ },
+ {
   "id": "pmid:43067593",
   "title": "Evaluation and comparison of metabolic syndrome prevalence using Joint Interim Statement and International Diabetes Federation definitions, and its contributing factors in the Persian cohort study",
   "authors": "Eghtesad S, Rayati M, Matin S, Faramarzi E et al.",
@@ -9984,6 +10211,32 @@
    "asthma + socioeconomic status"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43246045",
+  "title": "Mindful eating and weight-related behaviours among Qassim University students: A cross-sectional study",
+  "authors": "Almohaimeed RM, Almujaydil MS",
+  "journal": "Journal of family medicine and primary care",
+  "date": "2026-10-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246045/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "pmid:43245557",
+  "title": "A Comparison between Nebulized Magnesium Sulfate as an Adjunct to Salbutamol vs Nebulized Salbutamol Alone as a First-line Management for Acute Exacerbation of Asthma in Pediatric Population: A Randomized Controlled Trial",
+  "authors": "Sharma B, Singh R, Bhardwaj P, Sood A et al.",
+  "journal": "Indian journal of critical care medicine : peer-reviewed, official publication of Indian Society of Critical Care Medicine",
+  "date": "2026-10-01",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245557/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-29"
  },
  {
   "id": "pmid:43229030",
@@ -12849,256 +13102,6 @@
   "source": "PubMed",
   "tags": [
    "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42661937",
-  "title": "Association between short-term ambient temperature variability (TV, DTR, and TCN) and asthma-related healthcare visit risk in children and adolescents: a systematic review and meta-analysis",
-  "authors": "Nong C, Huang P",
-  "journal": "Frontiers in public health",
-  "date": "2026-08-13",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42661937/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1297996",
-  "title": "Association between Lifestyle Habits (Physical Exercise, Sleep, BMI, and Tobacco Consumption) and Academic Performance in Spanish University Students: A Cross-Sectional Study",
-  "authors": "Tardieu B, Pons P, de Coca TL, Haro G, Benito A, Sanfeliu P.",
-  "journal": "bioRxiv",
-  "date": "2026-08-13",
-  "url": "https://europepmc.org/article/PPR/PPR1297996",
-  "source": "Preprint",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42652644",
-  "title": "Sun Exposure and Asthma Prevalence in Spanish Schoolchildren and Adolescents in the Global Asthma Network (GAN) Phase I Study: A Semi-Individual Cross-Sectional Study",
-  "authors": "Arnedo-Pena A, Fattahi S, Aguinaga-Ontoso I, Bercedo-Sanz A et al.",
-  "journal": "Journal of clinical medicine",
-  "date": "2026-08-12",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42652644/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1297111",
-  "title": "Physical activity levels, perceived barriers, and stages of behaviour change for physical activity among urban university students in Bangladesh",
-  "authors": "Bhuiyan R, Akhter T, Banik PC, Ahmed KR, Hakim F.",
-  "journal": "Research Square",
-  "date": "2026-08-12",
-  "url": "https://europepmc.org/article/PPR/PPR1297111",
-  "source": "Preprint",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:43086729",
-  "title": "Temporal and spatial associations between mandatory grain fortification policy and noncommunicable disease burden in the United States: a population- and geography-based study",
-  "authors": "Zhou Y, Zhou SS",
-  "journal": "BMC public health",
-  "date": "2026-08-11",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43086729/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-26"
- },
- {
-  "id": "pmid:42643582",
-  "title": "Pulmonary function and risk factors in pediatric chest tightness variant asthma: a case-control study",
-  "authors": "Cao RY, He WC, Yu YB, Tong SS",
-  "journal": "Frontiers in pediatrics",
-  "date": "2026-08-11",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42643582/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42677140",
-  "title": "Asthma manifestations, health-related factors, and sickness absence: A national register-based study",
-  "authors": "Ekström S, Ödling M, Johansson G, Konradsen JR et al.",
-  "journal": "The journal of allergy and clinical immunology. Global",
-  "date": "2026-08-10",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42677140/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity",
-   "asthma + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42989166",
-  "title": "Risk factors for keratoconus: a systematic review and meta-analysis",
-  "authors": "Chen R, Ou X, Zeng Q",
-  "journal": "BMC ophthalmology",
-  "date": "2026-08-08",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42989166/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42983740",
-  "title": "Decomposing the rural-urban gap in overweight & obesity among reproductive age group women: a non-linear based fairlie decomposition analysis in indian context",
-  "authors": "Das P, Saha S, Roy TB",
-  "journal": "BMC women's health",
-  "date": "2026-08-08",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42983740/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42983730",
-  "title": "Between motivation and barriers: the inactivity - re-engagement cycle in adult women with obesity",
-  "authors": "Atalay G, İnal Özün Ö, Uğrak U",
-  "journal": "BMC public health",
-  "date": "2026-08-08",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42983730/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42983371",
-  "title": "Body composition, sarcopenia, and frailty among Northern seasonal migrant older adults: a cross-sectional study",
-  "authors": "Liang B, Sun X, Wang B, Yang T et al.",
-  "journal": "BMC public health",
-  "date": "2026-08-08",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42983371/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42977947",
-  "title": "Immigrant parents' perspectives on healthy growth in children: a qualitative study",
-  "authors": "Toftemo I, Glavin K, Yogaseelan C, Shakeel N et al.",
-  "journal": "BMC public health",
-  "date": "2026-08-07",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42977947/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:43052819",
-  "title": "Body fatness, physical activity and the risk of cervical cancer: results from the EPIC cohort",
-  "authors": "Roura E, Panera JA, Bonet C, Travier N et al.",
-  "journal": "BMC cancer",
-  "date": "2026-08-06",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43052819/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-19"
- },
- {
-  "id": "pmid:43019104",
-  "title": "Protection against diet-induced weight gain by a single-point mutation in Kir2.1 channels",
-  "authors": "Beverley KM, Munoz MD, Ahn SJ, Granados ST et al.",
-  "journal": "Scientific reports",
-  "date": "2026-08-06",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43019104/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-13"
- },
- {
-  "id": "pmid:42937303",
-  "title": "Obesity and allergic diseases in children: childhood asthma as a model for integrated management",
-  "authors": "Soldovieri S, Fenu G, Mori F, Lombardi E et al.",
-  "journal": "Current opinion in allergy and clinical immunology",
-  "date": "2026-08-06",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42937303/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42644891",
-  "title": "Causal Inference in Non-Allergic Asthma Associated with Obesity: Application of the Bradford Hill Viewpoints to a Complex Epidemiological Association",
-  "authors": "Leija-Martinez JJ, Ensaldo-Carrasco E, Sánchez-Muñoz F, Del-Río-Navarro BE et al.",
-  "journal": "Epidemiologia (Basel, Switzerland)",
-  "date": "2026-08-06",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42644891/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:43015687",
-  "title": "The role of social network processes in weight-related behaviours among young Bangladeshi women",
-  "authors": "Moonajilin MS, White KM, Obst P, Sendall MC",
-  "journal": "BMC public health",
-  "date": "2026-08-05",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43015687/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-12"
- },
- {
-  "id": "pmid:42972308",
-  "title": "Subclinical retinal and choroidal microvascular involvement in pediatric asthma: an OCTA-based analysis of corticosteroid exposure",
-  "authors": "Kilic G, Karali Z",
-  "journal": "BMC pediatrics",
-  "date": "2026-08-05",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42972308/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + children"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:42968047",
-  "title": "FABP4 and L-acetylcarnitine as candidate biomarkers for small airway dysfunction in children with obese type 2 asthma: a pilot cross-sectional multi-omics study",
-  "authors": "Wang Z, Zhao J, Wang Y, Dai Q et al.",
-  "journal": "BMC pulmonary medicine",
-  "date": "2026-08-05",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42968047/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + children",
-   "asthma + overweight | obesity"
   ],
   "added": "2026-11-10"
  }
