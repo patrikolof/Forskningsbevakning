@@ -174,6 +174,36 @@
   "added": "2026-11-29"
  },
  {
+  "id": "pmid:43259473",
+  "title": "Cardiac Structural and Functional Alterations in Pediatric Asthma: A Case-Control Echocardiographic Study",
+  "authors": "Sarı A, Görgülü E, Türkeli A",
+  "journal": "Journal of clinical ultrasound : JCU",
+  "date": "2026-12-31",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43259473/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-31",
+  "pending_mail": true
+ },
+ {
+  "id": "pmid:43259063",
+  "title": "Psychosocial burden and digital phenotyping in asthma: Integrating psychological, behavioral, and wearable-derived measures",
+  "authors": "Kontopoulou S, Gourgoulianis KI, Malli F, Kotsiou OS",
+  "journal": "Complementary therapies in medicine",
+  "date": "2026-12-31",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43259063/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + physical activity",
+   "asthma + adolescents"
+  ],
+  "added": "2026-12-31",
+  "pending_mail": true
+ },
+ {
   "id": "pmid:43227141",
   "title": "Social support and social environments for healthy eating and physical activity among Thai adults living with overweight or obesity: a qualitative study",
   "authors": "Mangkalard P, Fisher A, Burton A, Sriutaisuk S et al.",
@@ -200,6 +230,48 @@
   "added": "2026-11-10"
  },
  {
+  "id": "pmid:43259102",
+  "title": "Early life exposure to pollution and life-long respiratory disease risk: an expert overview",
+  "authors": "Robinson PD, Blake T, Reid N, Vilcins D et al.",
+  "journal": "Expert review of respiratory medicine",
+  "date": "2026-12-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43259102/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-31",
+  "pending_mail": true
+ },
+ {
+  "id": "pmid:43258618",
+  "title": "SERUM CYTOKINE LEVELS IN INDIVIDUALS WITH MODERATE-TO-SEVERE ASTHMA AND OBESITY",
+  "authors": "Rodrigues Santos AC, Nascimento E Lima D, das Chagas GPP, Santana CVN et al.",
+  "journal": "Respiratory medicine",
+  "date": "2026-12-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43258618/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2026-12-31",
+  "pending_mail": true
+ },
+ {
+  "id": "pmid:43257477",
+  "title": "Changes in Quality of Life and Physical Activity During Participation in the SLIM Intervention Among Pregnant Women With Overweight and Obesity: Quasi-Experimental Study",
+  "authors": "Ryhtä I, Niela-Vilén H, Kolari T, Kazemi K et al.",
+  "journal": "JMIR formative research",
+  "date": "2026-12-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43257477/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-31",
+  "pending_mail": true
+ },
+ {
   "id": "pmid:43254473",
   "title": "A Pre-implementation Evaluation to Inform the Adaptation of an Evidence-Based Family Healthy Weight Program to Incorporate Asthma Care and Telehealth Delivery",
   "authors": "Gundewar A, Kelly S, Luo M, Castro I et al.",
@@ -208,8 +280,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43254473/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2026-12-30",
   "pending_mail": true
@@ -265,8 +337,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43252854/",
   "source": "PubMed",
   "tags": [
-   "asthma + children",
-   "asthma + adolescents"
+   "asthma + adolescents",
+   "asthma + children"
   ],
   "added": "2026-12-30",
   "pending_mail": true
@@ -365,6 +437,20 @@
    "asthma + children"
   ],
   "added": "2026-12-29"
+ },
+ {
+  "id": "PPR:PPR1405819",
+  "title": "Gut Microbial Phospholipids Associate with Protection from Airway Atopic Disease and Induce Antiviral Immunity in Urban Children",
+  "authors": "Ozcam M, Lin DL, McCauley KE, Tolson D, Schachtschneider CS, Mandalaparthi S, Devries M, Sundaramurthy P, Visness CM, Calatroni A, Wheatley LM, Baloh CH, Sanda S, Jones SM, Becker PM, Rivera-Spoljaric K, Kattan M, OConnor GT, Wood RA, Bacharier LB, Togias A, Jackson DJ, Altman MC, Gern JE, Lynch SV.",
+  "journal": "bioRxiv",
+  "date": "2026-12-28",
+  "url": "https://europepmc.org/article/PPR/PPR1405819",
+  "source": "Preprint",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2026-12-31",
+  "pending_mail": true
  },
  {
   "id": "pmid:43250111",
@@ -691,6 +777,20 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-12-22"
+ },
+ {
+  "id": "PPR:PPR1406373",
+  "title": "Engineering N-lactoyl-phenylalanine secreting gut bacteria to combat diet-induced obesity",
+  "authors": "Ghaddar A, Liu Q, Yang Y, Yang Y, Yim J, Lazar JT, Xu Y, Tabor JJ.",
+  "journal": "bioRxiv",
+  "date": "2026-12-22",
+  "url": "https://europepmc.org/article/PPR/PPR1406373",
+  "source": "Preprint",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2026-12-31",
+  "pending_mail": true
  },
  {
   "id": "pmid:43228424",
@@ -13031,96 +13131,5 @@
    "asthma + adolescents"
   ],
   "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1303433",
-  "title": "Comparative Effects of Tamoxifen on NLRP3 Inflammasome Activation and IL-1β Secretion in Obese and Non-Obese Horses with Asthma",
-  "authors": "Morales N, Albornoz A, Henriquez C, Quiroga J, Burgos RA, Moran G.",
-  "journal": "Preprints.org",
-  "date": "2026-08-21",
-  "url": "https://europepmc.org/article/PPR/PPR1303433",
-  "source": "Preprint",
-  "tags": [
-   "asthma + overweight | obesity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1303418",
-  "title": "Parents’ Engagement, Fundamental Movement Skills, and Physical Activity in Early Childhood: A Narrative Review",
-  "authors": "Alvarez A, Gonzalez S, Zhang T.",
-  "journal": "Preprints.org",
-  "date": "2026-08-21",
-  "url": "https://europepmc.org/article/PPR/PPR1303418",
-  "source": "Preprint",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1302736",
-  "title": "Serum periostin across asthma severity strata in Indian children: a single-center exploratory cross-sectional study",
-  "authors": "D N, Mamidi AR, N S, D SK.",
-  "journal": "Research Square",
-  "date": "2026-08-21",
-  "url": "https://europepmc.org/article/PPR/PPR1302736",
-  "source": "Preprint",
-  "tags": [
-   "asthma + children"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:43053229",
-  "title": "Seasonal and daily rhythms in healthy adults and individuals with obesity: associations with selected hormones and lifestyle factors",
-  "authors": "Kanikowska D, Sato M",
-  "journal": "Journal of physiological anthropology",
-  "date": "2026-08-20",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43053229/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-19"
- },
- {
-  "id": "PPR:PPR1301691",
-  "title": "Effect of Combined Aerobic Exercise and Intermittent Fasting on Cholesterol, Uric Acid, and Blood Glucose Levels",
-  "authors": "Muriyati M, Alim A, Arimbi A, Hamdana H, Amirullah A, Siringoringo E, Nur A, Rista R, Fatimah N.",
-  "journal": "Research Square",
-  "date": "2026-08-20",
-  "url": "https://europepmc.org/article/PPR/PPR1301691",
-  "source": "Preprint",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:43026541",
-  "title": "Body weight history from young adulthood and subsequent blood pressure trajectories in a Japanese employment-based health-check cohort: a retrospective longitudinal study",
-  "authors": "Iizuka K",
-  "journal": "BMC public health",
-  "date": "2026-08-19",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43026541/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-14"
- },
- {
-  "id": "pmid:43026525",
-  "title": "Pre-IVF lifestyle intervention and reproductive outcomes in women with overweight or obesity undergoing IVF: a randomized clinical trial",
-  "authors": "Tan J, Hou S, Wu S, Zhang S et al.",
-  "journal": "Reproductive biology and endocrinology : RB&E",
-  "date": "2026-08-19",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43026525/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-14"
  }
 ]
