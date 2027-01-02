@@ -188,6 +188,20 @@
   "added": "2026-11-29"
  },
  {
+  "id": "pmid:43264930",
+  "title": "Metabolic dysfunction in respiratory disease: Triglyceride-glucose index at the cardiopulmonary-metabolic interface",
+  "authors": "Wu Z, Yao T, Liu B, Lu M et al.",
+  "journal": "Journal of translational internal medicine",
+  "date": "2026-12-31",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43264930/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + overweight | obesity"
+  ],
+  "added": "2027-01-02",
+  "pending_mail": true
+ },
+ {
   "id": "pmid:43263632",
   "title": "In vivo circadian gene expression in paediatric asthma",
   "authors": "Powell WT, Clark LV, Debley JS",
@@ -1073,6 +1087,20 @@
   "added": "2026-12-23"
  },
  {
+  "id": "pmid:43264983",
+  "title": "Digital health interventions for obesity: a structured narrative overview of selected systematic reviews",
+  "authors": "Wu X",
+  "journal": "Obesity pillars",
+  "date": "2026-12-17",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43264983/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2027-01-02",
+  "pending_mail": true
+ },
+ {
   "id": "pmid:43264158",
   "title": "The comparison of obesity awareness status of sport sciences students in terms of various variables",
   "authors": "Tazegül Ü, Bora MV, Büyükbasmaci YE, Bora MM et al.",
@@ -1387,6 +1415,20 @@
    "asthma + children"
   ],
   "added": "2026-12-17"
+ },
+ {
+  "id": "pmid:43264738",
+  "title": "The lived experiences of patients with obesity using and discontinuing semaglutide or tirzepatide for weight loss",
+  "authors": "Nicklas JM, King LE, Lockhart S, Taormina JM et al.",
+  "journal": "Obesity pillars",
+  "date": "2026-12-15",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43264738/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2027-01-02",
+  "pending_mail": true
  },
  {
   "id": "pmid:43255714",
@@ -3730,6 +3772,20 @@
   "added": "2026-12-03"
  },
  {
+  "id": "pmid:43265220",
+  "title": "Defining Design Requirements for Pediatric Non-immersive Virtual Reality Asthma Education Through Human-Centered Design",
+  "authors": "Navas Nazario A, Livingston FR, Leon W, Molello N",
+  "journal": "Cureus",
+  "date": "2026-11-30",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43265220/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + children"
+  ],
+  "added": "2027-01-02",
+  "pending_mail": true
+ },
+ {
   "id": "pmid:43261356",
   "title": "Bilateral Segmental Pulmonary Embolism With Marked Troponin Elevation and Preserved Right Ventricular Function in a 19-Year-Old With Rhinovirus-Positive Illness",
   "authors": "Raza SI, Broche Tremol P, Ahmed F, Marcin J et al.",
@@ -4906,6 +4962,20 @@
    "asthma + children"
   ],
   "added": "2026-11-22"
+ },
+ {
+  "id": "pmid:43265027",
+  "title": "Pathways linking a peer-led asthma self-management intervention to asthma control and quality of life in adolescents",
+  "authors": "Rhee H, Love T",
+  "journal": "The journal of allergy and clinical immunology. Global",
+  "date": "2026-11-20",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43265027/",
+  "source": "PubMed",
+  "tags": [
+   "asthma + adolescents"
+  ],
+  "added": "2027-01-02",
+  "pending_mail": true
  },
  {
   "id": "pmid:43141411",
@@ -7069,8 +7139,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43261259/",
   "source": "PubMed",
   "tags": [
-   "asthma + overweight | obesity",
-   "asthma + children"
+   "asthma + children",
+   "asthma + overweight | obesity"
   ],
   "added": "2027-01-01",
   "pending_mail": true
@@ -7232,6 +7302,20 @@
    "overweight | obesity + physical activity"
   ],
   "added": "2026-11-10"
+ },
+ {
+  "id": "pmid:43264652",
+  "title": "Lifestyle factors and the incidence of premature major adverse cardiovascular events in the VA Million Veteran Program",
+  "authors": "Nguyen XT, Salvati LR, Li Y, Houghton SC et al.",
+  "journal": "American journal of preventive cardiology",
+  "date": "2026-11-04",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43264652/",
+  "source": "PubMed",
+  "tags": [
+   "overweight | obesity + physical activity"
+  ],
+  "added": "2027-01-02",
+  "pending_mail": true
  },
  {
   "id": "pmid:43054388",
@@ -13066,83 +13150,5 @@
    "asthma + children"
   ],
   "added": "2026-11-20"
- },
- {
-  "id": "pmid:42861070",
-  "title": "Remission in moderate-to-severe pediatric asthma: Definitions, assessment, prevalence, predictors, and outcomes-a scoping review",
-  "authors": "Laurier C, Fénélon-Dimanche R, Tse SM, Longo C",
-  "journal": "The journal of allergy and clinical immunology. Global",
-  "date": "2026-08-25",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42861070/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + adolescents"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1305343",
-  "title": "Abdominal Obesity, Testosterone Deficiency and Sedentary Lifestyle in Young Men from the General Population: The Relationship with Semen Quality, Hormonal and Metabolic Status",
-  "authors": "Osadchuk L, Osadchuk A.",
-  "journal": "Preprints.org",
-  "date": "2026-08-25",
-  "url": "https://europepmc.org/article/PPR/PPR1305343",
-  "source": "Preprint",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1304889",
-  "title": "Exploring the feasibility of an mHealth intervention delivered by an exercise physiologist within a UK Complications from Excess Weight service: qualitative findings from a randomised controlled trial- MOTIVATE-CEW",
-  "authors": "Davies AP, Hesketh KL, Kinnafick F, Crozier A, Apperley L, Clarke E, Jones H, Senniappan S, Cocks M.",
-  "journal": "Research Square",
-  "date": "2026-08-25",
-  "url": "https://europepmc.org/article/PPR/PPR1304889",
-  "source": "Preprint",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "PPR:PPR1304875",
-  "title": "Obesity-related knowledge, practices, and BMI-for-age status among adolescent senior secondary school students in Bwari Area Council, Abuja, Nigeria: a cross-sectional study",
-  "authors": "Peace AA, Odubia JS, Aigbedion Y, Olugbade SE, Anih NO, Olanrewaju J.",
-  "journal": "Research Square",
-  "date": "2026-08-25",
-  "url": "https://europepmc.org/article/PPR/PPR1304875",
-  "source": "Preprint",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-10"
- },
- {
-  "id": "pmid:43155105",
-  "title": "Chronic disease vulnerability in Ukraine during armed conflict",
-  "authors": "Bukhari MH, Sikder IU, Pavlova I, Fiedler N et al.",
-  "journal": "Communications medicine",
-  "date": "2026-08-24",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43155105/",
-  "source": "PubMed",
-  "tags": [
-   "asthma + socioeconomic status"
-  ],
-  "added": "2026-12-09"
- },
- {
-  "id": "pmid:43053149",
-  "title": "Nutritional status and dietary profile of people living with HIV/AIDS in three care sites of the Mbouda Health District, West Cameroon",
-  "authors": "Pagning Ngankeu AL, Maffo Tazoho G, Epock Nguia TU, Moyo Tachoum JR et al.",
-  "journal": "BMC nutrition",
-  "date": "2026-08-24",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43053149/",
-  "source": "PubMed",
-  "tags": [
-   "overweight | obesity + physical activity"
-  ],
-  "added": "2026-11-19"
  }
 ]
